@@ -9,7 +9,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
 
   <!-- Document title -->
-  <title>Maa Hospital || Role Setup</title>
+  <title>Sunetro Dignostic Centre|| Role Setup</title>
 
   <meta name="description" content="Druglix - Pharmacy Management System" />
   <meta name="author" content="techlozi" />
@@ -34,7 +34,7 @@
   <link rel="stylesheet" id="css-app" href="{{ asset('assets/css/app.css') }}" />
   <link rel="stylesheet" id="css-app-custom" href="{{ asset('assets/css/app-custom.css') }}" />
   <!-- End Stylesheets -->
-  
+
 @toastr_css
 
 </head>
@@ -107,18 +107,18 @@
                                 <td style="width:20%">{{$users->email}}</td>
                                 <td>{{$users->password}}</td>
                                 <td>
-                                    @if($users->users_type =='1')         
-                                    <span class="label m-r-xs" style=" background-color: green;">Superadmin</span>   
-                                    @elseif($users->users_type =='2')         
-                                    <span class="label m-r-xs" style=" background-color: blue;">Doctor</span>   
-                                    @elseif($users->users_type =='3')  
-                                        <span class="label m-r-xs" style=" background-color: red;">Receptionist</span>   
+                                    @if($users->users_type =='1')
+                                    <span class="label m-r-xs" style=" background-color: green;">Superadmin</span>
+                                    @elseif($users->users_type =='2')
+                                    <span class="label m-r-xs" style=" background-color: blue;">Doctor</span>
+                                    @elseif($users->users_type =='3')
+                                        <span class="label m-r-xs" style=" background-color: red;">Receptionist</span>
                                     @endif
                                 <td>
-                                    @if($users->status =='Active')         
-                                        <span class="label m-r-xs" style=" background-color: green;">{{ $users->status }}</span>     
+                                    @if($users->status =='Active')
+                                        <span class="label m-r-xs" style=" background-color: green;">{{ $users->status }}</span>
                                     @else
-                                        <span class="label m-r-xs" style=" background-color: red;">{{ $users->status }}</span>   
+                                        <span class="label m-r-xs" style=" background-color: red;">{{ $users->status }}</span>
                                     @endif
                                 </td>
                                 <td class="text-center">

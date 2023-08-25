@@ -9,7 +9,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
 
   <!-- Document title -->
-  <title>Maa Hospital || Patient Registration</title>
+  <title>Sunetro Dignostic Centre|| Patient Registration</title>
 
   <meta name="description" content="Druglix - Pharmacy Management System" />
   <meta name="author" content="techlozi" />

@@ -9,7 +9,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"/>
 
     <!-- Document title -->
-    <title>Maa Hospital || Reminder Notification</title>
+    <title>Sunetro Dignostic Centre|| Reminder Notification</title>
 
     <meta name="description" content="Stolas - Your Business Assistant"/>
     <meta name="author" content="rustheme"/>

@@ -4,9 +4,10 @@
     <div class="app-layout-drawer-scroll">
         <!-- Drawer logo -->
         <div id="logo" class="drawer-header">
-            <a href="{{route('home')}}">
+            <a href="{{ route('home') }}">
                 {{-- <img class="img-responsive" src="{{ asset("assets/img/logo/logo1.jpeg") }}" title="Sunetro Dignostic Centre" alt="NodeTech Solutions"/></a> --}}
                 <h4 class="text-center">Sunetro Dignostic Centre</h4>
+            </a>
         </div>
 
         <!-- Drawer navigation -->
@@ -18,10 +19,10 @@
                     <a href="javascript:void(0)"><i class="fa fa-tachometer"></i>Dashboard</a>
                     <ul class="nav nav-subnav">
                         <li>
-                            <a href="{{route('home')}}">Quick access</a>
+                            <a href="{{ route('home') }}">Quick access</a>
                         </li>
                         <li>
-                            <a href="{{route('dashboard')}}">Dashboard</a>
+                            <a href="{{ route('dashboard') }}">Dashboard</a>
                         </li>
                     </ul>
                 </li>
@@ -30,13 +31,13 @@
                     <a href="javascript:void(0)"><i class="fa fa-calendar"></i>Appointment</a>
                     <ul class="nav nav-subnav">
                         <li>
-                            <a href="{{ route("Appointment.index") }}">New Appointment</a>
+                            <a href="{{ route('Appointment.index') }}">New Appointment</a>
                         </li>
                         <li>
-                            <a href="{{ route("appointment_list") }}">View List</a>
+                            <a href="{{ route('appointment_list') }}">View List</a>
                         </li>
                         <li>
-                            <a href="{{ route("appointment_list","EMG") }}">On Emergency</a>
+                            <a href="{{ route('appointment_list', 'EMG') }}">On Emergency</a>
                         </li>
 
                     </ul>
@@ -45,10 +46,10 @@
                     <a href="javascript:void(0)"><i class="fa fa-wheelchair"></i>Patient</a>
                     <ul class="nav nav-subnav">
                         <li>
-                            <a href="{{route('create_patient')}}">Patient Registration</a>
+                            <a href="{{ route('create_patient') }}">Patient Registration</a>
                         </li>
                         <li>
-                            <a href="{{route('patient')}}">Patient List</a>
+                            <a href="{{ route('patient') }}">Patient List</a>
                         </li>
                     </ul>
                 </li>
@@ -56,16 +57,14 @@
                     <a href="javascript:void(0)"><i class="fa fa-user-md"></i>Doctor</a>
                     <ul class="nav nav-subnav">
                         <li>
-                            <a href="{{route('doctors')}}">Doctor's</a>
+                            <a href="{{ route('doctors') }}">Doctor's</a>
                         </li>
                         <li>
-                            <a href="{{route('AssignDoctorSchedule.create')}}">Assign Doctor Schedule</a>
+                            <a href="{{ route('AssignDoctorSchedule.create') }}">Assign Doctor Schedule</a>
                         </li>
-                        <!-- <li>
-                                                  <a href="#">Schedule Setup</a>
-                                              </li> -->
+
                         <li>
-                            <a href="{{route('AssignDoctorSchedule.index')}}">All schedules</a>
+                            <a href="{{ route('AssignDoctorSchedule.index') }}">All schedules</a>
                         </li>
                     </ul>
                 </li>
@@ -73,10 +72,10 @@
                     <a href="javascript:void(0)"><i class="fa fa-hospital-o"></i>Departments</a>
                     <ul class="nav nav-subnav">
                         <li>
-                            <a href="{{ route('department')}}">Department</a>
+                            <a href="{{ route('department') }}">Department</a>
                         </li>
                         <li>
-                            <a href="{{ route('room')}}">Room Setup</a>
+                            <a href="{{ route('room') }}">Room Setup</a>
                         </li>
                     </ul>
                 </li>
@@ -84,10 +83,10 @@
                     <a href="javascript:void(0)"><i class="fa fa-certificate"></i>Certificate</a>
                     <ul class="nav nav-subnav">
                         <li>
-                            <a href="{{route('create_born')}}">Create Certificate</a>
+                            <a href="{{ route('create_born') }}">Create Certificate</a>
                         </li>
                         <li>
-                            <a href="{{route('born')}}">All Record's</a>
+                            <a href="{{ route('born') }}">All Record's</a>
                         </li>
                     </ul>
                 </li>
@@ -96,10 +95,10 @@
                     <a href="javascript:void(0)"><i class="fa fa-hospital-o"></i>Billing</a>
                     <ul class="nav nav-subnav">
                         <li>
-                            <a href="{{ route("billing.create") }}">Create Bill</a>
+                            <a href="{{ route('billing.create') }}">Create Bill</a>
                         </li>
                         <li>
-                            <a href="{{ route("billing.index") }}">All Bill's</a>
+                            <a href="{{ route('billing.index') }}">All Bill's</a>
                         </li>
                     </ul>
                 </li>
@@ -107,10 +106,10 @@
                     <a href="javascript:void(0)"><i class="fa fa-money"></i>Payment</a>
                     <ul class="nav nav-subnav">
                         <li>
-                            <a href="{{ route("collect_payment") }}">Collect Payment</a>
+                            <a href="{{ route('collect_payment') }}">Collect Payment</a>
                         </li>
                         <li>
-                            <a href="{{ route("pay_list") }}">All Payment's</a>
+                            <a href="{{ route('pay_list') }}">All Payment's</a>
                         </li>
                     </ul>
                 </li>
@@ -118,16 +117,16 @@
                     <a href="javascript:void(0)"><i class="fa fa-stack-overflow"></i>Service</a>
                     <ul class="nav nav-subnav">
                         <li>
-                            <a href="{{route('create_service')}}">Create Service</a>
+                            <a href="{{ route('create_service') }}">Create Service</a>
                         </li>
                         <li>
-                            <a href="{{route('service')}}">All Service's</a>
+                            <a href="{{ route('service') }}">All Service's</a>
                         </li>
                         <li>
-                            <a href="{{ route("package.create") }}">Create Package</a>
+                            <a href="{{ route('package.create') }}">Create Package</a>
                         </li>
                         <li>
-                            <a href="{{ route("package.index")}}">All Package's</a>
+                            <a href="{{ route('package.index') }}">All Package's</a>
                         </li>
                     </ul>
                 </li>
@@ -136,78 +135,87 @@
                     <a href="javascript:void(0)"><i class="ion-clipboard"></i>Inventory</a>
                     <ul class="nav nav-subnav">
                         <li>
-                            <a href="{{ route('category')}}">Head Of Category</a>
+                            <a href="{{ route('category') }}">Head Of Category</a>
                         </li>
                         <li>
-                            <a href="{{ route('income')}}">Income/Expenses</a>
+                            <a href="{{ route('income') }}">Income/Expenses</a>
                         </li>
                     </ul>
-                    <li class="nav-item nav-item-has-subnav">
-                        <a href="javascript:void(0)"><i class="ion-clipboard"></i>Store</a>
-                        <ul class="nav nav-subnav">
-                          <li>
-                            <a href="{{ route('store_category')}}">Head Of Category</a>
-                          </li>
-                          <li>
-                            <a href="{{ route('stock')}}">Stock</a>
-                          </li>
-                          <li>
-                            <a href="{{ route('store_transaction')}}">Stock Transaction</a>
-                          </li>
-                        </ul>
-                    </li>
-                </li>
-                <li class="nav-item">
-                    <a href="#"><i class="fa fa-sitemap"></i>Summary For Pharmacy</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#"><i class="fa fa-bar-chart"></i>Summary</a>
-                </li>
                 <li class="nav-item nav-item-has-subnav">
+                    <a href="javascript:void(0)"><i class="ion-clipboard"></i>Store</a>
+                    <ul class="nav nav-subnav">
+                        <li>
+                            <a href="{{ route('store_category') }}">Head Of Category</a>
+                        </li>
+                        <li>
+                            <a href="{{ route('stock') }}">Stock</a>
+                        </li>
+                        <li>
+                            <a href="{{ route('store_transaction') }}">Stock Transaction</a>
+                        </li>
+                    </ul>
+                </li>
+                </li>
+                {{-- <li class="nav-item">
+                    <a href="#"><i class="fa fa-sitemap"></i>Summary For Pharmacy</a>
+                </li> --}}
+                <li class="nav-item nav-item-has-subnav">
+                    <a href="javascript:void(0)"><i class="ion-clipboard"></i>Reports</a>
+                    <ul class="nav nav-subnav">
+                        <li>
+                            <a href="{{ route('appointment-report') }}">Appointment Reports</a>
+                        </li>
+                        <li>
+                            <a href="{{ route('store_category') }}">Sales Reports</a>
+                        </li>
+
+                    </ul>
+                </li>
+                {{-- <li class="nav-item nav-item-has-subnav">
                     <a href="javascript:void(0)"><i class="ion-android-textsms"></i>SMS Services</a>
                     <ul class="nav nav-subnav">
 
                         <li>
-                            <a href="{{route('doctor_index')}}">SMS to Doctor</a>
+                            <a href="{{ route('doctor_index') }}">SMS to Doctor</a>
                         </li>
 
                         <li>
-                            <a href="{{route('patient_index')}}">SMS to Patient</a>
+                            <a href="{{ route('patient_index') }}">SMS to Patient</a>
                         </li>
                         <li>
-                            <a href="{{ route('reminder')}}">Set Reminder</a>
+                            <a href="{{ route('reminder') }}">Set Reminder</a>
                         </li>
                         <li>
-                            <a href="{{ route('sms_history_index')}}">History List</a>
+                            <a href="{{ route('sms_history_index') }}">History List</a>
                         </li>
                         <li>
-                            <a href="{{ route('custom_sms')}}">Custom List</a>
+                            <a href="{{ route('custom_sms') }}">Custom List</a>
                         </li>
 
                     </ul>
-                </li>
-                <li class="nav-item nav-drawer-header">System Setup</li>
+                </li> --}}
+                {{-- <li class="nav-item nav-drawer-header">System Setup</li>
                 <li class="nav-item nav-item-has-subnav">
                     <a href="javascript:void(0)"><i class="fa fa-stack-overflow"></i>Menu</a>
                     <ul class="nav nav-subnav">
                         <li>
-                            <a href="{{route('create_menu')}}">Create Menu</a>
+                            <a href="{{ route('create_menu') }}">Create Menu</a>
                         </li>
                         <li>
-                            <a href="{{route('menu')}}">Preview Menu's</a>
+                            <a href="{{ route('menu') }}">Preview Menu's</a>
                         </li>
                     </ul>
-                </li>
+                </li> --}}
                 <li class="nav-item nav-item-has-subnav">
                     <a href="javascript:void(0)"><i class="fa fa-stack-overflow"></i>User Role</a>
                     <ul class="nav nav-subnav">
                         <li>
-                            <a href="{{route('create_users')}}">Create User</a>
+                            <a href="{{ route('create_users') }}">Create User</a>
                         </li>
                         <li>
-                            <a href="{{route('users')}}">Manage Users</a>
+                            <a href="{{ route('users') }}">Manage Users</a>
                         </li>
-                        <li>
+                        {{-- <li>
                             <a href="#">Role Management</a>
                         </li>
                         <li>
@@ -215,7 +223,7 @@
                         </li>
                         <li>
                             <a href="#">Manage Role Setup</a>
-                        </li>
+                        </li> --}}
                     </ul>
                 </li>
                 <li class="nav-item nav-drawer-header">Settings Section</li>
@@ -223,16 +231,17 @@
                     <a href="#"><i class="fa fa-key"></i>Subscription</a>
                 </li>
                 <li class="nav-item">
-                    <a href="{{ route("settings") }}"><i class="ion-android-settings"></i>Settings</a>
+                    <a href="{{ route('settings') }}"><i class="ion-android-settings"></i>Settings</a>
                 </li>
                 <li class="nav-item">
                     <a href="{{ route('logout') }}"
-                       onclick="event.preventDefault();
-                                                     document.getElementById('logout-form').submit();"><i class="ion-log-out"></i>Log Out</a>
+                        onclick="event.preventDefault();
+                                                     document.getElementById('logout-form').submit();"><i
+                            class="ion-log-out"></i>Log Out</a>
                 </li>
                 <div class="drawer-footer">
-                    <p class="copyright">techlozi &copy;</p>
-                    <a href="https://www.techlozi.com/" target="_blank" rel="nofollow">Visit us...</a>
+                    <p class="copyright">NodeTech Solution &copy;</p>
+                    <a href="https://www.nodetechit.com/" target="_blank" rel="nofollow">Visit us...</a>
                 </div>
             </ul>
         </nav>

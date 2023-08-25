@@ -22,7 +22,7 @@ use App\Http\Controllers\StoreCategoryController;
 use App\Http\Controllers\IncomeExpensesController;
 use App\Http\Controllers\StoreTransactionController;
 use App\Http\Controllers\AssignDoctorScheduleController;
-
+use App\Http\Controllers\ReportController;
 
 Route::get('/', function () {
     return redirect('/home');
@@ -33,7 +33,8 @@ Route::group(['middleware' => 'auth'], function () {
     Route::get('/home', [HomeController::class, 'index'])->name('home');
     Route::get('/dashboard', [HomeController::class, 'dashboard'])->name('dashboard');
     Route::get('/dashboard_search', [HomeController::class, 'dashboard_search'])->name('dashboard_search');
-# Room
+    Route::get('/appiontment_search', [ReportController::class, 'appiontment_search'])->name('appiontment_search');
+    # Room
     Route::get('/room', [RoomController::class, 'all_room'])->name('room');
     Route::get('/room/create', [RoomController::class, 'create'])->name('create_room');
     Route::post('/room/store', [RoomController::class, 'store_room'])->name('store_room');
@@ -42,7 +43,7 @@ Route::group(['middleware' => 'auth'], function () {
     Route::delete('delete/room/{id}', [RoomController::class, 'delete_room'])->name('delete_room');
 
 
-#Department
+    #Department
     Route::get('/department', [DepartmentController::class, 'all_room'])->name('department');
     Route::get('/department/create', [DepartmentController::class, 'create'])->name('create_department');
     Route::post('/department/store', [DepartmentController::class, 'store_department'])->name('store_department');
@@ -50,7 +51,7 @@ Route::group(['middleware' => 'auth'], function () {
     Route::get('/department/edit/{id}', [DepartmentController::class, 'edit_department'])->name('edit_department');
     Route::post('/department/update/{id}', [DepartmentController::class, 'update_department'])->name('update_department');
 
-#Menu
+    #Menu
     Route::get('/menu', [MenuController::class, 'all_menu'])->name('menu');
     Route::get('/menu/create', [MenuController::class, 'create'])->name('create_menu');
     Route::post('/menu/store', [MenuController::class, 'store_menu'])->name('store_menu');
@@ -58,7 +59,7 @@ Route::group(['middleware' => 'auth'], function () {
     Route::get('/menu/edit/{id}/', [MenuController::class, 'edit_menu'])->name('edit_menu');
     Route::post('/menu/update/{id}/', [MenuController::class, 'update_menu'])->name('update_menu');
 
-#Service
+    #Service
     Route::get('/service', [ServiceController::class, 'all_service'])->name('service');
     Route::get('/service/create', [ServiceController::class, 'create'])->name('create_service');
     Route::post('/service/store', [ServiceController::class, 'store_service'])->name('store_service');
@@ -66,7 +67,7 @@ Route::group(['middleware' => 'auth'], function () {
     Route::get('/service/edit/{id}', [ServiceController::class, 'edit_service'])->name('edit_service');
     Route::post('/service/update/{id}', [ServiceController::class, 'update_service'])->name('update_service');
 
-#patient
+    #patient
     Route::get('/patient', [PatientController::class, 'all_patient'])->name('patient');
     Route::get('/patient/create', [PatientController::class, 'create_patient'])->name('create_patient');
     Route::post('/patient/store', [PatientController::class, 'store'])->name('store');
@@ -79,7 +80,7 @@ Route::group(['middleware' => 'auth'], function () {
     Route::get('/search_patient_by_appointment_id', [PatientController::class, 'search_patient_by_appointment_id'])->name('search_patient_by_appointment_id');
 
 
-#users
+    #users
     Route::get('/users', [UserController::class, 'index'])->name('users');
     Route::get('/users/create', [UserController::class, 'create_users'])->name('create_users');
     Route::post('/users/store', [UserController::class, 'store_users'])->name('store_users');
@@ -87,7 +88,7 @@ Route::group(['middleware' => 'auth'], function () {
     Route::get('/users/edit/{id}', [UserController::class, 'edit_users'])->name('edit_users');
     Route::post('/users/update/{id}', [UserController::class, 'update_users'])->name('update_users');
 
-#doctor
+    #doctor
     Route::get('/doctors', [DoctorController::class, 'index'])->name('doctors');
     Route::get('/doctors/create', [DoctorController::class, 'create_doctors'])->name('create_doctors');
     Route::post('/doctors/store', [DoctorController::class, 'store_doctors'])->name('store_doctors');
@@ -99,7 +100,7 @@ Route::group(['middleware' => 'auth'], function () {
     Route::post('department-wise-doctor', [DoctorController::class, 'departmentWiseDoctor'])->name('department-wise-doctor');
     Route::get('/prescription/{id}', [AppointmentController::class, 'prescription'])->name('prescription');
     Route::get('/appointment_list/{type?}', [AppointmentController::class, 'appointment_list'])->name('appointment_list');
-# new born
+    # new born
     Route::get('/born', [BornController::class, 'index'])->name('born');
     Route::get('/born/create', [BornController::class, 'create'])->name('create_born');
     Route::post('/born/store', [BornController::class, 'store'])->name('store_born');
@@ -154,10 +155,10 @@ Route::group(['middleware' => 'auth'], function () {
     Route::post('/reminder/store', [SmsReminder::class, 'store'])->name('reminder_store');
     Route::get('/reminder/dlt/{id?}', [SmsReminder::class, 'dlt'])->name('reminder_dlt');
 
-    Route::get('paitent_sms',[SMSPortal::class, 'paitent_sms'])->name('paitent_sms');
-    Route::get('doctor_sms',[SMSPortal::class, 'doctor_sms'])->name('doctor_sms');
-    Route::get('reminder_sms',[SMSPortal::class, 'reminder_sms'])->name('reminder_sms');
-    Route::get('custom_sms',[SMSPortal::class, 'custom_sms'])->name('custom_sms');
+    Route::get('paitent_sms', [SMSPortal::class, 'paitent_sms'])->name('paitent_sms');
+    Route::get('doctor_sms', [SMSPortal::class, 'doctor_sms'])->name('doctor_sms');
+    Route::get('reminder_sms', [SMSPortal::class, 'reminder_sms'])->name('reminder_sms');
+    Route::get('custom_sms', [SMSPortal::class, 'custom_sms'])->name('custom_sms');
 
     //store
     Route::get('/store-category', [StoreCategoryController::class, 'index'])->name('store_category');
@@ -180,4 +181,11 @@ Route::group(['middleware' => 'auth'], function () {
     Route::post('/discharge/update/{id}', [BornController::class, 'discharge_update'])->name('update_discharge');
     Route::get('/discharge/profile/{id}', [BornController::class, 'discharge_profile'])->name('discharge_profile');
 
+
+    Route::get('appointment-report', [ReportController::class, 'appointmentReport'])->name('appointment-report');
+
+    Route::resource("AssignDoctorSchedule", AssignDoctorScheduleController::class);
+    Route::resource("Appointment", AppointmentController::class);
+    Route::resource("package", PackageController::class);
+    Route::resource("billing", BillingController::class);
 });

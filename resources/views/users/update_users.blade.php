@@ -9,7 +9,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
 
   <!-- Document title -->
-  <title>Maa Hospital || User Create</title>
+  <title>Sunetro Dignostic Centre|| User Create</title>
 
   <meta name="description" content="Druglix - Pharmacy Management System" />
   <meta name="author" content="techlozi" />
@@ -91,21 +91,21 @@
                       <label class="col-md-4 control-label">User Name:</label>
                       <div class="col-md-8">
                         <input name="name" type="text" class="form-control" id="name" placeholder="Amin Ahmed" value="{{$users->name}}">
-                    
+
                       </div>
                     </div>
                     <div class="form-group">
                       <label class="col-md-4 control-label">Email:</label>
                       <div class="col-md-8">
                         <input name="email" type="email" class="form-control" placeholder="example@example.com" value="{{$users->email}}">
-               
+
                       </div>
                     </div>
                     <div class="form-group">
                       <label class="col-md-4 control-label">Password:</label>
                       <div class="col-md-8">
                         <input name="password" type="password" class="form-control"  placeholder="*****" value="{{$users->password}}">
-                 
+
                       </div>
                     </div>
                     <div class="form-group">
@@ -116,7 +116,7 @@
                           <option value="1" {{($users->users_type == '1') ? 'Selected' : ''}}>Superadmin</option>
                           <option value="2" {{($users->users_type == '2') ? 'Selected' : ''}}>Doctor</option>
                           <option value="3" {{($users->users_type == '3') ? 'Selected' : ''}}>Receptionist</option>
-                
+
                         </select>
                       </div>
                     </div>
@@ -126,7 +126,7 @@
                         <div class="form-check">
                           <label class="radio-inline"><input type="radio" name="status" value="Active" {{($users->status == 'Active') ? 'checked' : ''}}>Active</label>
                           <label class="radio-inline"><input type="radio" name="status" value="Inactive" {{($users->status == 'Inactive') ? 'checked' : ''}}>Inactive</label>
-                      
+
                         </div>
                       </div>
                     </div>

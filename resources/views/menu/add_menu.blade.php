@@ -9,7 +9,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
 
   <!-- Document title -->
-  <title>Maa Hospital || Menu Setup</title>
+  <title>Sunetro Dignostic Centre|| Menu Setup</title>
 
   <meta name="description" content="Druglix - Pharmacy Management System" />
   <meta name="author" content="techlozi" />
@@ -91,14 +91,14 @@
                       <label class="col-md-4 control-label">Name of Menu:</label>
                       <div class="col-md-8">
                         <input name="menu_name" required type="text" class="form-control" placeholder="Home" value="">
-                       
+
                       </div>
                     </div>
                     <div class="form-group">
                       <label class="col-md-4 control-label">Menu Icon:</label>
                       <div class="col-md-8">
                         <input name="icon" type="text" class="form-control" placeholder="fa fa-icon" value="">
-                       
+
                       </div>
                     </div>
                     <div class="form-group">
@@ -111,14 +111,14 @@
                                 <option value="{{$menu->id}}" >{{ $menu->menu_name }}</option>
                           @endforeach
                         </select>
-                      
+
                       </div>
                     </div>
                     <div class="form-group">
                       <label class="col-md-4 control-label">URL:</label>
                       <div class="col-md-8">
                         <input name="uri" type="text" class="form-control" placeholder="link" value="">
-                      
+
                       </div>
                     </div>
                     <div class="form-group">
@@ -127,7 +127,7 @@
                         <div class="form-check">
                           <label class="radio-inline"><input type="radio" name="status" value="Active" checked>Active</label>
                           <label class="radio-inline"><input type="radio" name="status" value="Inactive">Inactive</label>
-                         
+
                         </div>
                       </div>
                     </div>

@@ -9,7 +9,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
 
   <!-- Document title -->
-  <title>Maa Hospital || Certificate</title>
+  <title>Sunetro Dignostic Centre|| Certificate</title>
 
   <meta name="description" content="Druglix - Pharmacy Management System" />
   <meta name="author" content="techlozi" />
@@ -128,7 +128,7 @@
                                   </div>
                                 </td>
                             </tr>
-                        @endforeach  
+                        @endforeach
                       </tbody>
                     </table>
                   </div>
@@ -222,7 +222,7 @@
             @jquery
             @toastr_js
             @toastr_render
-            
+
             <!-- AppUI Core JS: jQuery, Bootstrap, slimScroll, scrollLock and App.js -->
             <script src="{{ asset('assets/js/core/jquery.min.js') }}"></script>
             <script src="{{ asset('assets/js/core/bootstrap.min.js') }}"></script>

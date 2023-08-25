@@ -9,7 +9,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
 
   <!-- Document title -->
-  <title>Maa Hospital || Service Create</title>
+  <title>Sunetro Dignostic Centre|| Service Create</title>
 
   <meta name="description" content="Druglix - Pharmacy Management System" />
   <meta name="author" content="techlozi" />
@@ -91,21 +91,21 @@
                       <label class="col-md-4 control-label" for="title">Service Title</label>
                       <div class="col-md-8">
                         <input class="form-control" type="text" name="title" placeholder="Ttitle here" required>
-                  
+
                       </div>
                     </div>
                     <div class="form-group">
                       <label class="col-md-4 control-label" for="description">Description</label>
                       <div class="col-md-8">
                         <textarea name="description" class="form-control" placeholder="services description here " rows="5"></textarea>
-                
+
                       </div>
                     </div>
                     <div class="form-group">
                       <label class="col-md-4 control-label" for="rate">Service Rate</label>
                       <div class="col-md-8">
                         <input class="form-control" required type="text" name="rate" placeholder="৳...">
-          
+
                       </div>
                     </div>
                     <div class="form-group">
@@ -114,7 +114,7 @@
                         <div class="form-check">
                           <label class="radio-inline"><input type="radio" name="status" value="Active" checked>Active</label>
                           <label class="radio-inline"><input type="radio" name="status" value="Inactive">Inactive</label>
- 
+
                         </div>
                       </div>
                     </div>

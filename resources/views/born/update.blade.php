@@ -9,7 +9,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
 
   <!-- Document title -->
-  <title>Maa Hospital || Certificate</title>
+  <title>Sunetro Dignostic Centre|| Certificate</title>
 
   <meta name="description" content="Druglix - Pharmacy Management System" />
   <meta name="author" content="techlozi" />
@@ -77,7 +77,7 @@
             <div class="col-md-12">
               <!-- Condensed Table -->
               <div class="card">
-      
+
                 <div class="card-block tab-content">
                   <div class="tab-pane active" id="btabs-static-home">
                     <div class="h4" style="text-align: center">

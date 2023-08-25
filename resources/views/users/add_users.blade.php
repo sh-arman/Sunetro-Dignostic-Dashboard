@@ -9,7 +9,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
 
   <!-- Document title -->
-  <title>Maa Hospital || User Create</title>
+  <title>Sunetro Dignostic Centre|| User Create</title>
 
   <meta name="description" content="Druglix - Pharmacy Management System" />
   <meta name="author" content="techlozi" />
@@ -91,21 +91,21 @@
                       <label class="col-md-4 control-label">User Name:</label>
                       <div class="col-md-8">
                         <input name="name" required type="text" class="form-control" id="name" placeholder="Amin Ahmed">
-                        
+
                       </div>
                     </div>
                     <div class="form-group">
                       <label class="col-md-4 control-label">Email:</label>
                       <div class="col-md-8">
                         <input name="email" required type="email" class="form-control" placeholder="example@example.com">
-                       
+
                       </div>
                     </div>
                     <div class="form-group">
                       <label class="col-md-4 control-label">Password:</label>
                       <div class="col-md-8">
                         <input name="password" type="password" required class="form-control"  placeholder="*****">
-                        
+
                       </div>
                     </div>
                     <div class="form-group">
@@ -116,7 +116,7 @@
                           <option value="1">Superadmin</option>
                           <option value="2">Doctor</option>
                           <option value="3">Receptionist</option>
-                         
+
                         </select>
                       </div>
                     </div>
@@ -126,7 +126,7 @@
                         <div class="form-check">
                           <label class="radio-inline"><input type="radio" name="status" value="Active" checked>Active</label>
                           <label class="radio-inline"><input type="radio" name="status" value="Inactive">Inactive</label>
-                        
+
                         </div>
                       </div>
                     </div>

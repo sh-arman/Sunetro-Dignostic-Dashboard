@@ -9,7 +9,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
 
         <!-- Document title -->
-        <title>Maa Hospital || Department List</title>
+        <title>Sunetro Dignostic Centre|| Department List</title>
 
         <meta name="description" content="Stolas - Your Business Assistant" />
         <meta name="author" content="rustheme" />
@@ -105,14 +105,14 @@
                                                 <td class="font-400">{{$departments->department_name}}</td>
                                                 <td>{{$departments->department_description}}</td>
                                                 <td>
-                                                    @if($departments->department_status =='Active')         
-                                                        <span class="label m-r-xs" style=" background-color: green;">{{ $departments->department_status }}</span>     
+                                                    @if($departments->department_status =='Active')
+                                                        <span class="label m-r-xs" style=" background-color: green;">{{ $departments->department_status }}</span>
                                                     @else
-                                                        <span class="label m-r-xs" style=" background-color: red;">{{ $departments->department_status }}</span>   
+                                                        <span class="label m-r-xs" style=" background-color: red;">{{ $departments->department_status }}</span>
                                                     @endif
                                                 </td>
                                                 <td class="text-center">
-                                                    <div class="btn-group"> 
+                                                    <div class="btn-group">
                                                         <a href="{{ route('edit_department',  $departments->id)}}"><button class="btn btn-xs btn-default" title="Edit"><i class="ion-edit"></i></button></a>
                                                         <a href="" onclick="if(confirm('Do you want to delete this department?'))event.preventDefault(); document.getElementById('delete-{{$departments->id}}').submit();" class="btn btn-xs btn-default" type="button" data-toggle="tooltip" title="Remove"><i class="ion-close"></i></a>
                                                         <form id="delete-{{$departments->id}}" method="post" action="{{route('delete_department',$departments->id)}}" style="display: none;">
