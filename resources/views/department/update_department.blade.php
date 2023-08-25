@@ -9,7 +9,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
 
         <!-- Document title -->
-        <title>Maa Hospital || New Department</title>
+        <title>Sunetro Dignostic Centre|| New Department</title>
 
         <meta name="description" content="Druglix - Pharmacy Management System" />
         <meta name="author" content="techlozi" />
@@ -92,15 +92,15 @@
                                               <label class="col-md-4 control-label">Department Name</label>
                                               <div class="col-md-8">
                                                   <input name="department_name" value="{{$department->department_name}}" type="text" class="form-control" id="department_name" placeholder="Department Name" required>
-                                                 
+
                                               </div>
                                           </div>
-                                          
+
                                           <div class="form-group">
                                                 <label class="col-md-4 control-label" for="department_description">Description</label>
                                                 <div class="col-md-8">
                                                     <textarea id="department_description" name="department_description" class="form-control" rows="7">{{$department->department_description}}</textarea>
-                                                   
+
                                                 </div>
                                             </div>
                                             <div class="form-group">
@@ -109,7 +109,7 @@
                                               <div class="form-check">
                                                <label class="radio-inline"><input type="radio" name="department_status" value="Active" {{ $department->department_status == "Active" ? 'checked' : '' }}>Active</label>
                                                <label class="radio-inline"><input type="radio" name="department_status" value="Inactive" {{ $department->department_status == "Inactive" ? 'checked' : '' }}>Inactive</label>
-                                                
+
                                               </div>
                                             </div>
                                             </div>

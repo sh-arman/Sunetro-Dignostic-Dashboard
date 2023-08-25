@@ -9,7 +9,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
 
         <!-- Document title -->
-        <title>Maa Hospital || Patient List</title>
+        <title>Sunetro Dignostic Centre|| Patient List</title>
 
         <meta name="description" content="Stolas - Your Business Assistant" />
         <meta name="author" content="rustheme" />
@@ -29,7 +29,7 @@
         <link rel="stylesheet" id="css-app" href="{{ asset('assets/css/app.css') }}" />
         <link rel="stylesheet" id="css-app-custom" href="{{ asset('assets/css/app-custom.css') }}" />
         <!-- End Stylesheets -->
-        
+
 @toastr_css
 
     </head>
@@ -111,7 +111,7 @@
                                                 <td>{{$patients->address}}</td>
                                                 <td class="text-center">
                                                     <div class="btn-group">
-                                                        <a href="{{ route('edit_patient', $patients->id)}}"><button class="btn btn-xs btn-default" type="button" data-toggle="tooltip" title="Edit"><i class="ion-edit"></i></button></a>  
+                                                        <a href="{{ route('edit_patient', $patients->id)}}"><button class="btn btn-xs btn-default" type="button" data-toggle="tooltip" title="Edit"><i class="ion-edit"></i></button></a>
                                                         <a href="" onclick="if(confirm('Do you want to delete this record ?'))event.preventDefault(); document.getElementById('delete-{{$patients->id}}').submit();" class="btn btn-xs btn-default" type="button" data-toggle="tooltip" title="Remove"><i class="ion-close"></i></a>
                                                         <form id="delete-{{$patients->id}}" method="post" action="{{route('delete_patient',$patients->id)}}" style="display: none;">
                                                             @csrf

@@ -8,7 +8,7 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
   <!-- Document title -->
-  <title>Maa Hospital || Doctor's</title>
+  <title>Sunetro Dignostic Centre|| Doctor's</title>
   <meta name="description" content="eledger - An Assistant for Your Business" />
   <meta name="author" content="techlozi" />
   <meta name="robots" content="noindex, nofollow" />
@@ -25,7 +25,7 @@
   <link rel="stylesheet" id="css-app-custom" href="{{ asset('assets/css/app-custom.css') }}" />
   <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
   <!-- End Stylesheets -->
-  
+
 @toastr_css
 
 </head>
@@ -114,10 +114,10 @@
                       <p class="small text-muted">{{$doctor->specialist}}</p>
                       <p class="small text-muted">+88 {{$doctor->phone}}</p>
                       <p>
-                        @if($doctor->status =='Active')         
-                        <span class="label m-r-xs" style=" background-color: green;">{{ $doctor->status }}</span>     
+                        @if($doctor->status =='Active')
+                        <span class="label m-r-xs" style=" background-color: green;">{{ $doctor->status }}</span>
                         @else
-                            <span class="label m-r-xs" style=" background-color: red;">{{ $doctor->status }}</span>   
+                            <span class="label m-r-xs" style=" background-color: red;">{{ $doctor->status }}</span>
                         @endif
                       </p>
                     </div>

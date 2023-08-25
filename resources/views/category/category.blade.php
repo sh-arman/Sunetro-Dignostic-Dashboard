@@ -9,7 +9,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
 
   <!-- Document title -->
-  <title>Maa Hospital || Head Of Category</title>
+  <title>Sunetro Dignostic Centre|| Head Of Category</title>
 
   <meta name="description" content="Stolas - Your Business Assistant" />
   <meta name="author" content="rustheme" />
@@ -102,10 +102,10 @@
                                 <td class="font-500">{{$category->category_name}}</td>
                                 <td>{{$category->description}}</td>
                                 <td>
-                                    @if($category->status =='Active')         
-                                        <span class="label m-r-xs" style=" background-color: green;">{{ $category->status }}</span>     
+                                    @if($category->status =='Active')
+                                        <span class="label m-r-xs" style=" background-color: green;">{{ $category->status }}</span>
                                     @else
-                                        <span class="label m-r-xs" style=" background-color: red;">{{ $category->status }}</span>   
+                                        <span class="label m-r-xs" style=" background-color: red;">{{ $category->status }}</span>
                                     @endif
                                 </td>
                                 <td class="text-center">

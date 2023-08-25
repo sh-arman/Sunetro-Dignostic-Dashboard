@@ -9,7 +9,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"/>
 
     <!-- Document title -->
-    <title>Maa Hospital || New Room</title>
+    <title>Sunetro Dignostic Centre|| New Room</title>
 
     <meta name="description" content="Druglix - Pharmacy Management System"/>
     <meta name="author" content="techlozi"/>
@@ -95,7 +95,7 @@
                                         <div class="col-md-8">
                                             <input name="room_no" required type="text" class="form-control" id="room_no"
                                                    placeholder="Room xx">
-                              
+
                                         </div>
                                     </div>
                                     <div class="form-group">
@@ -110,7 +110,7 @@
                                                         value="{{$departments->id}}">{{ $departments->department_name }}</option>
                                                 @endforeach
                                             </select>
-                              
+
                                         </div>
                                     </div>
                                     <div class="form-group">
@@ -119,7 +119,7 @@
                                         <div class="col-md-8">
                                             <textarea name="description" class="form-control" placeholder="Description"
                                                       rows="7"></textarea>
-                             
+
                                         </div>
                                     </div>
                                     <div class="form-group">
@@ -130,7 +130,7 @@
                                                                                    value="Active" checked>Active</label>
                                                 <label class="radio-inline"><input type="radio" name="room_status"
                                                                                    value="Inactive">Inactive</label>
-                                
+
                                             </div>
                                         </div>
                                     </div>

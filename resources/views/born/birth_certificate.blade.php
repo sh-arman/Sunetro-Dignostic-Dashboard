@@ -8,7 +8,7 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
   <!-- Document title -->
-  <title>Maa Hospital || Birth Certificate </title>
+  <title>Sunetro Dignostic Centre|| Birth Certificate </title>
   <meta name="description" content="eledger - An Assistant for Your Business" />
   <meta name="author" content="techlozi" />
   <meta name="robots" content="noindex, nofollow" />
@@ -126,7 +126,7 @@
   @jquery
   @toastr_js
   @toastr_render
-  
+
   <!-- AppUI Core JS: jQuery, Bootstrap, slimScroll, scrollLock and App.js -->
   <!-- AppUI Core JS: jQuery, Bootstrap, slimScroll, scrollLock and App.js -->
   <script src="{{ asset('assets/js/core/jquery.min.js') }}"></script>

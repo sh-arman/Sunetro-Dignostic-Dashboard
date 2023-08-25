@@ -9,7 +9,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
 
         <!-- Document title -->
-        <title>Maa Hospital || Preview Menu</title>
+        <title>Sunetro Dignostic Centre|| Preview Menu</title>
 
         <meta name="description" content="Stolas - Your Business Assistant" />
         <meta name="author" content="rustheme" />
@@ -29,7 +29,7 @@
         <link rel="stylesheet" id="css-app" href="{{ asset('assets/css/app.css') }}" />
         <link rel="stylesheet" id="css-app-custom" href="{{ asset('assets/css/app-custom.css') }}" />
         <!-- End Stylesheets -->
-        
+
 @toastr_css
 
     </head>
@@ -111,14 +111,14 @@
                                         <td class="font-400">{{$menus->menu->menu_name}}</td>
                                         <td>{{$menus->url}}</td>
                                         <td>
-                                            @if($menus->status =='Active')         
-                                                <span class="label m-r-xs" style=" background-color: green;">{{ $menus->status }}</span>     
+                                            @if($menus->status =='Active')
+                                                <span class="label m-r-xs" style=" background-color: green;">{{ $menus->status }}</span>
                                             @else
-                                                <span class="label m-r-xs" style=" background-color: red;">{{ $menus->status }}</span>   
+                                                <span class="label m-r-xs" style=" background-color: red;">{{ $menus->status }}</span>
                                             @endif
                                         </td>
                                         <td class="text-center">
-                                            <div class="btn-group"> 
+                                            <div class="btn-group">
                                                 <a href="{{ route('edit_menu', $menus->id)}}"><button class="btn btn-xs btn-default" title="Edit"><i class="ion-edit"></i></button></a>
                                                 <a href="" onclick="if(confirm('Do you want to delete this record ?'))event.preventDefault(); document.getElementById('delete-{{$menus->id}}').submit();" class="btn btn-xs btn-default" type="button" data-toggle="tooltip" title="Remove"><i class="ion-close"></i></a>
                                                 <form id="delete-{{$menus->id}}" method="post" action="{{route('delete_menu',$menus->id)}}" style="display: none;">

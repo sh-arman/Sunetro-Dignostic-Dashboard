@@ -9,7 +9,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"/>
 
     <!-- Document title -->
-    <title>Maa Hospital || Payment Collect</title>
+    <title>Sunetro Dignostic Centre|| Payment Collect</title>
 
     <meta name="description" content="Stolas - Your Business Assistant"/>
     <meta name="author" content="rustheme"/>
@@ -79,7 +79,7 @@
         <main class="app-layout-content">
             <!-- Page Content -->
             <div class="container-fluid p-y-md">
-                
+
                     <div class="card">
                         <div class="card-block clearfix">
                             <div class="row">
@@ -109,7 +109,7 @@
 
 
                     </div>
-               
+
 
             </div>
 

@@ -9,7 +9,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
 
   <!-- Document title -->
-  <title>Maa Hospital || Transaction History</title>
+  <title>Sunetro Dignostic Centre|| Transaction History</title>
 
   <meta name="description" content="AppUI - Admin Dashboard Template & UI Framework" />
   <meta name="author" content="rustheme" />
@@ -191,7 +191,7 @@
                         <td>{{$store_trans->date}}</td>
                         <td>{{$store_trans->item_name}}</td>
                         <td>{{$store_trans->type}}</td>
-                        <td> 
+                        <td>
                           @if($store_trans->type=='Buy')
                               {{$store_trans->buy}}
                           @elseif($store_trans->type=='Uses')
@@ -199,7 +199,7 @@
                           @else
                             {{$store_trans->damage}}
                           @endif
-                          
+
                         </td>
                         <td class="text-center hidden-xs">
                             <div class="btn-group">

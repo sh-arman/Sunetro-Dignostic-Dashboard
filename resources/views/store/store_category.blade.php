@@ -9,7 +9,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
 
   <!-- Document title -->
-  <title>Maa Hospital || Store Category</title>
+  <title>Sunetro Dignostic Centre|| Store Category</title>
 
   <meta name="description" content="Stolas - Your Business Assistant" />
   <meta name="author" content="rustheme" />
@@ -122,7 +122,7 @@
                                       @else
                                       <span class="label m-r-xs" style=" background-color: red;"> Stock Out</span>
                                       @endif
-                                      
+
                                     </td>
                                     <td class="text-center hidden-xs">
                                     <div class="btn-group">

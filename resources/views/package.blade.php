@@ -9,7 +9,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"/>
 
     <!-- Document title -->
-    <title>Maa Hospital || Package List</title>
+    <title>Sunetro Dignostic Centre|| Package List</title>
 
     <meta name="description" content="Stolas - Your Business Assistant"/>
     <meta name="author" content="rustheme"/>

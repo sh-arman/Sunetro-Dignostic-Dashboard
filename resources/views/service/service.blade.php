@@ -9,7 +9,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"/>
 
     <!-- Document title -->
-    <title>Maa Hospital || Services List</title>
+    <title>Sunetro Dignostic Centre|| Services List</title>
 
     <meta name="description" content="Stolas - Your Business Assistant"/>
     <meta name="author" content="rustheme"/>
@@ -31,7 +31,7 @@
     <link rel="stylesheet" id="css-app" href="{{ asset('assets/css/app.css') }}"/>
     <link rel="stylesheet" id="css-app-custom" href="{{ asset('assets/css/app-custom.css') }}"/>
     <!-- End Stylesheets -->
-    
+
 @toastr_css
 
 </head>

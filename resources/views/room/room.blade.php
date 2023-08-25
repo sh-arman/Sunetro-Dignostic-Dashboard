@@ -9,7 +9,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
 
         <!-- Document title -->
-        <title>Maa Hospital || Room Setup</title>
+        <title>Sunetro Dignostic Centre|| Room Setup</title>
 
         <meta name="description" content="Stolas - Your Business Assistant" />
         <meta name="author" content="rustheme" />
@@ -28,7 +28,7 @@
         <link rel="stylesheet" id="css-app" href="{{ asset('assets/css/app.css') }}" />
         <link rel="stylesheet" id="css-app-custom" href="{{ asset('assets/css/app-custom.css') }}" />
         <!-- End Stylesheets -->
-        
+
 @toastr_css
 
     </head>
@@ -36,11 +36,11 @@
     <body class="app-ui layout-has-drawer layout-has-fixed-header">
         <div class="app-layout-canvas">
             <div class="app-layout-container">
-        
+
               <!-- Drawer -->
               @include("nav")
               <!-- End drawer -->
-        
+
               <!-- Header -->
               <header class="app-layout-header">
                 <nav class="navbar navbar-default">
@@ -59,11 +59,11 @@
                         <span class="icon-bar"></span>
                       </button>
                       <span class="navbar-page-title">
-        
+
                         All &ndash; Department by Room
                       </span>
                     </div>
-        
+
                     <div class="collapse navbar-collapse" id="header-navbar-collapse">
                     </div>
                   </div>
@@ -72,7 +72,7 @@
                 <!-- .navbar-default -->
               </header>
               <!-- End header -->
-        
+
               <main class="app-layout-content">
                 <!-- Page Content -->
                 <div class="container-fluid p-y-md">
@@ -105,21 +105,21 @@
                                     <tr>
                                         <td class="text-center">{{$i++}}</td>
                                         <td>
-                                          
+
                                               {{$rooms->department->department_name}}
-  
+
                                         </td>
                                         <td class="font-400">{{$rooms->room_no}}</td>
                                         <td>{{$rooms->description}}</td>
                                         <td>
-                                            @if($rooms->room_status =='Active')         
-                                                <span class="label m-r-xs" style=" background-color: green;">{{ $rooms->room_status }}</span>     
+                                            @if($rooms->room_status =='Active')
+                                                <span class="label m-r-xs" style=" background-color: green;">{{ $rooms->room_status }}</span>
                                             @else
-                                                <span class="label m-r-xs" style=" background-color: red;">{{ $rooms->room_status }}</span>   
+                                                <span class="label m-r-xs" style=" background-color: red;">{{ $rooms->room_status }}</span>
                                             @endif
                                         </td>
                                         <td class="text-center">
-                                            <div class="btn-group"> 
+                                            <div class="btn-group">
                                                 <a href="{{ route('edit_room', $rooms->id)}}"><button class="btn btn-xs btn-default" title="Edit"><i class="ion-edit"></i></button></a>
                                                 <a href="" onclick="if(confirm('Do you want to delete this record ?'))event.preventDefault(); document.getElementById('delete-{{$rooms->id}}').submit();" class="btn btn-xs btn-default" type="button" data-toggle="tooltip" title="Remove"><i class="ion-close"></i></a>
                                                 <form id="delete-{{$rooms->id}}" method="post" action="{{route('delete_room',$rooms->id)}}" style="display: none;">
