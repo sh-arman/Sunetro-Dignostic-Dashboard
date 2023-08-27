@@ -44,7 +44,7 @@ Route::group(['middleware' => 'auth'], function () {
 
 
     #Department
-    Route::get('/department', [DepartmentController::class, 'all_room'])->name('department');
+    Route::get('/department', [DepartmentController::class, 'all_department'])->name('department');
     Route::get('/department/create', [DepartmentController::class, 'create'])->name('create_department');
     Route::post('/department/store', [DepartmentController::class, 'store_department'])->name('store_department');
     Route::delete('/department/delete/{id}', [DepartmentController::class, 'delete'])->name('delete_department');

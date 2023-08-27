@@ -78,19 +78,18 @@
 
         <main class="app-layout-content">
             <!-- Page Content -->
-            <div class="container-fluid p-y-md">
+            <div class="container">
                 <div class="card">
                     <div class="row">
                         <div class="col-md-12">
                             <div class="js-slider slick-nav-white slick-nav-hover">
                                 <div>
-                                    <img class="img-responsive" src="{{ asset("assets/img/photos/h80.png") }}" width="100%" alt=""/>
+                                    <img class="img-responsive" src="{{ asset("assets/img/logo/logo4.png") }}" width="100%"  alt=""/>
                                 </div>
                             </div>
                         </div>
                         <div class="card-header">
-                            <div class="col-md-12"
-                                 style="padding:2px;border:1px solid #9C9C9C;margin:2px;border-radius:5px;">
+                            <div class="col-md-12" style="margin-top: -20px; border-bottom: 1px solid #9C9C9C;">
                                 <div class="col-md-6 pull-left">
                                     @php
                                     $barID = 'A-'.date("Y",strtotime($appointment->created_at)).'-'.date("m",strtotime($appointment->created_at)).'-'.$appointment->id;
@@ -101,10 +100,10 @@
                                     <p>
                                         <small>
                                             <b>Appointment ID: A-{{ date("Y",strtotime($appointment->created_at)) }}-{{ date("m",strtotime($appointment->created_at)) }}-{{ $appointment->id }} </b><br>
-                                            <b>{{ $appointment->fullname }}</b><br>
+                                            <b>Patient Name: {{ $appointment->fullname }}</b><br>
                                             <b>Phone: </b>{{ $appointment->phone }} <br>
                                             <b>Age: </b>{{ $appointment->age }} ||
-                                            <b>Gender:</b>{{ $appointment->gender }} || <b>BP:</b>{{ $appointment->bp }}
+                                            <b>Gender: </b>{{ $appointment->gender }} || <b>BP: </b>{{ $appointment->bp }}
                                             <br>
                                             <b>Address: </b>{{$appointment->address}}
                                         </small>
@@ -112,26 +111,52 @@
                                 </div>
                                 <div class="col-md-6 text-right">
                                     <b>Serial: {{ $appointment->sl }}</b> || <b>{{ $appointment->room_no }}</b> || Date: {{ date("d M,Y",strtotime($appointment->app_date)) }}<br>
-                                    <p><small> <b>{{ $doctor->doctor_name }}</b> <br>
+                                    <p><small> Doctor name: <b>{{ $doctor->doctor_name }}</b> <br>
                                             {{ $doctor->bio }}
                                         </small>
                                     </p>
                                 </div>
                             </div>
                         </div>
-                        <div class="card-block">
-                            <div class="col-md-12">
-                                <h1>&#8478;</h1>
-                            </div>
+                        <div class="card-block" style="min-height: 50vh;">
+                            <h1>&#8478;</h1>
+
+                            <img src="{{ asset("assets/img/logo/logo2.jpeg") }}"
+                                style="width:30%; opacity:30%; margin: auto; display: block; margin-top: 6rem;"
+                                alt=""/>
+
+
                         </div>
+
                     </div>
 
+
                 </div>
+                {{-- <footer style="display: flex; justify-content: space-around; font-size: 12px;">
+                    <div class="text-center">
+                        <p style="font-weight: bold;">চেম্বার-১ <br>
+                            ল্যাবএইড ডায়াগনস্টিক, মেরুল বাড্ডা,ঢাকা <br>
+                            <b style="color: red; font-weight: bold;">মোবাইলঃ ০১৭৬৬-৬৬০২০৮</b> <br>
+                            (শনি,সোম ও বুধবার, সন্ধ্যা ৭ টা থেকে রাত ১০টা)
+                        </p>
+                    </div>
+                    <div class="text-center">
+                        <p style="font-weight: bold;">চেম্বার-২  <br>
+                            পপুলার ডায়াগনস্টিক সেন্টার লিঃ (বাড্ডা শাখা)<br>
+                            <b style="color: red; font-weight: bold;">হটলাইনঃ ০৯৬১৩-৭৮৭৮০৯, ০৯৬৬৬-৭৮৭৮০৯</b> <br>
+                            (রবি,মঙ্গল ও বৃহস্পতিবার, সন্ধ্যা ৬:৩০ থেকে রাত ৮:৩০)
+                        </p>
+                    </div>
+                    <div class="text-center">
+                        <p style="font-weight: bold;">চেম্বার-৩ <br>
+                            ফরাজী হাসপাতাল, বনশ্রী, ঢাকা<br>
+                            <b style="color: red; font-weight: bold;">মোবাইলঃ ০১৭৬৬-১১১১৩৭</b>  <br>
+                        </p>
+                    </div>
+            </footer> --}}
             </div>
             <!-- End Page Content -->
-
         </main>
-
 
     </div>
     <!-- .app-layout-container -->

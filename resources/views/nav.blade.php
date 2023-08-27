@@ -14,15 +14,15 @@
         <nav class="drawer-main">
             <ul class="nav nav-drawer">
 
-                <li class="nav-item nav-drawer-header">Apps</li>
+                {{-- <li class="nav-item nav-drawer-header">Apps</li> --}}
                 <li class="nav-item nav-item-has-subnav">
                     <a href="javascript:void(0)"><i class="fa fa-tachometer"></i>Dashboard</a>
                     <ul class="nav nav-subnav">
-                        <li>
+                        {{-- <li>
                             <a href="{{ route('home') }}">Quick access</a>
-                        </li>
+                        </li> --}}
                         <li>
-                            <a href="{{ route('dashboard') }}">Dashboard</a>
+                            <a href="{{ route('dashboard') }}">Dashboard 2</a>
                         </li>
                     </ul>
                 </li>

@@ -107,7 +107,7 @@
                             <div class="card-block tab-content">
                                 <div class="tab-pane active" id="btabs-static-id">
                                     <div class="form-group row">
-                                        <div class="card">
+                                        <div class="">
                                             <div class="card" style="width:30rem;">
                                                 <div class="card-block clearfix">
                                                     <div class="text-center">
@@ -119,8 +119,8 @@
                                                              src="data:image/png;base64,{{DNS1D::getBarcodePNG($patients->id, 'C39')}}"
                                                              alt="barcode"/>
                                                         <p><b>ID: P-{{ $patients->id }}</b></p><br>
-                                                        <img class="img" style="width: 150px; height:40px;"
-                                                             src="{{ asset('assets/img/photos/bill.png') }}"
+                                                        <img class="img" style="width: 60px; height:60px;"
+                                                             src="{{ asset('assets/img/logo/logo2.jpeg') }}"
                                                              alt="logo"/>
                                                     </div>
                                                     <div class="pull-left">

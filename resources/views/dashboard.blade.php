@@ -23,7 +23,6 @@
     <link rel="stylesheet" id="css-ionicons" href="assets/css/ionicons.css"/>
     <link rel="stylesheet" id="css-bootstrap" href="assets/css/bootstrap.css"/>
     <link rel="stylesheet" id="css-app" href="assets/css/app.css"/>
-    <link rel="stylesheet" id="css-app-custom" href="assets/css/app-custom.css"/>
     <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
     <link rel="stylesheet" href="assets/js/plugins/select2/select2.min.css"/>
     <link rel="stylesheet" href="assets/js/plugins/select2/select2-bootstrap.css"/>

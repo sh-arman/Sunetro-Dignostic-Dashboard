@@ -15,7 +15,6 @@ Author: rustheme
 	z-index: 5;
 	display: block;
 	width: 240px;
-	background-color: #fff;
 	border-right: 1px solid #eeeeee;
 	font-weight: 500;
 	background-color: #fff;
@@ -92,6 +91,7 @@ Author: rustheme
 	padding-left: 52.99999px;
 	color: inherit;
 	font-weight: 500;
+    color: #1C3460;
 }
 
 .nav-drawer > li > a {
@@ -113,16 +113,18 @@ Author: rustheme
 .nav-drawer > li > a > i {
 	position: absolute;
 	left: 21px;
-	font-size: 1.25em;
+	font-size: 1.5em;
 	line-height: 1.25;
+
 }
 
 .nav-drawer-header {
 	padding: 15px 24px 5px;
-	font-size: 87.5%;
+	font-size: 100%;
 	letter-spacing: .5px;
 	text-transform: uppercase;
-	opacity: .38;
+	opacity: .88;
+
 }
 
 .nav-drawer-header:first-of-type {
@@ -159,7 +161,7 @@ Author: rustheme
 .nav-subnav > li > a {
 	padding-left: 55.99999px;
 	padding-right: 24px;
-	color: #838383;
+	color: #1C3460;
 }
 
 .nav-subnav > li > a:hover, .nav-subnav > li > a:focus, .nav-subnav > li > a:active {
@@ -180,7 +182,7 @@ Author: rustheme
 	padding-right: 24px;
 	padding-bottom: 24px;
 	padding-left: 24px;
-	font-size: 13px;
+	font-size: 16px;
 	line-height: 24px;
 }
 

@@ -9,7 +9,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
 
     <!-- Document title -->
-    <title>Sunetro Dignostic Centre|| techlozi</title>
+    <title>Sunetro Dignostic Centre|| Dashboard 2</title>
 
     <meta name="description" content="Stolas - Your Business Assistant" />
     <meta name="author" content="rustheme" />

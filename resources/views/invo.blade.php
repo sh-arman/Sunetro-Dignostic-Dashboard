@@ -85,7 +85,7 @@
                         <div class="col-md-12">
                             <div class="js-slider slick-nav-white slick-nav-hover text-center">
                                 <div style="margin-left: 20px;">
-                                    <img class="img-responsive" src="../../assets/img/photos/h80.png" width="96%"
+                                    <img class="img-responsive" src="../../assets/img/logo/logo3.png" width="96%"
                                          alt=""/>
                                 </div>
                             </div>
@@ -102,9 +102,8 @@
                                     @php
                                     echo  $barcode;
                                      @endphp
-                                    <p><small>
-                                            <b>Patient
-                                                Id:{{ isset($invoice->patient_id )? "P-".$invoice->patient_id: ""}}  </b><br>
+                                    <p><small">
+                                            <b>Patient Id: {{ isset($invoice->patient_id )? "P-".$invoice->patient_id: ""}}  </b><br>
                                             <b>Name: </b>{{ $invoice->fullname }} <br>
                                             <b>Phone: </b>{{ $invoice->phone }} <br>
                                             <b>Address: </b>{{ $invoice->address }}
@@ -146,9 +145,9 @@
                                 <table class="table table-bordered table-condensed">
                                     <thead>
                                     <tr>
-                                        <th class="text-center"></th>
-                                        <th>Item</th>
-                                        <th>Quantity</th>
+                                        <th class="text-center" style="width: 5%;">S/N</th>
+                                        <th style="width: 50%;">Item</th>
+                                        <th style="width: 10%;">Quantity</th>
                                         <th>Unit Price</th>
                                         <th>Total</th>
                                     </tr>
@@ -201,7 +200,7 @@
                             </div>
                             <hr>
                             <div class="col-md-12">
-                                <p class="text-center text-muted"><small>System Generated Invoice, Powered By <b>'techlozi'</b></small>
+                                <p class="text-center text-muted"><small>System Generated Invoice, Powered By <b>@ NodeTech IT Solution</b></small>
                                 </p>
                             </div>
                         </div>

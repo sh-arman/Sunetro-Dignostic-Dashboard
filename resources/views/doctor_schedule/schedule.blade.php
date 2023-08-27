@@ -28,7 +28,6 @@
     <link rel="stylesheet" id="css-ionicons" href="{{ asset('assets/css/ionicons.css') }}"/>
     <link rel="stylesheet" id="css-bootstrap" href="{{ asset('assets/css/bootstrap.css') }}"/>
     <link rel="stylesheet" id="css-app" href="{{ asset('assets/css/app.css') }}"/>
-    <link rel="stylesheet" id="css-app-custom" href="{{ asset('assets/css/app-custom.css') }}"/>
     <!-- End Stylesheets -->
     @toastr_css
 </head>
@@ -84,14 +83,16 @@
                             <div class="card-header">
                                 <h4>#Doctor's Schedule list</h4>
                                 <ul class="card-actions">
-                                    <li>
+                                    <li >
                                         <a href="{{ route("AssignDoctorSchedule.create") }}"><i
                                                 class="fa fa-plus-circle"></i>&nbsp;&nbsp;Add New</a>
                                     </li>
                                 </ul>
                             </div>
                             <div class="card-block">
-                                <table class="table table-bordered table-vcenter table-condensed js-dataTable-full">
+                                <table class="table table-bordered table-vcenter table-condensed js-dataTable-full" style="display: block !important;
+                                overflow-x: auto !important;
+                                width: 100% !important;">
                                     <thead>
                                     <tr>
                                         <th class="text-center"></th>
@@ -116,11 +117,9 @@
                                             <td>{{$schedule->room_no}}</td>
                                             <td>
                                                 @if($schedule->status =='Active')
-                                                    <span class="label m-r-xs"
-                                                          style=" background-color: green;">{{ $schedule->status }}</span>
+                                                    <span class="label m-r-xs" style=" background-color: green;">{{ $schedule->status }}</span>
                                                 @else
-                                                    <span class="label m-r-xs"
-                                                          style=" background-color: red;">{{ $schedule->status }}</span>
+                                                    <span class="label m-r-xs" style=" background-color: red;">{{ $schedule->status }}</span>
                                                 @endif
                                             </td>
                                             <td class="text-center">
@@ -131,9 +130,8 @@
 {{--                                                    </a>--}}
                                                     <a href="{{ route("schedule_delete",$schedule->all_id) }}" onclick="javascript:return confirm('Are you sure you want to delete this?')"
 
-                                                       class="btn btn-xs btn-default" type="button"
-                                                       data-toggle="tooltip" title="Remove"><i
-                                                            class="ion-close"></i></a>
+                                                       class="label m-r-xs btn btn-xs btn-default" type="button"  data-toggle="tooltip" title="Remove" style=" background-color: red;">
+                                                       <i class="ion-close"></i></a>
 
                                                 </div>
                                             </td>
