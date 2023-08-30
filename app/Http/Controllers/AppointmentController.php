@@ -121,8 +121,16 @@ class AppointmentController extends Controller
     {
         $appointment = Appointment::find($id);
         $doctor = Doctor::find($appointment->doctor_id);
-        return view("prescription", compact("appointment", "doctor"));
+        // return view("prescription", compact("appointment", "doctor"));
+        return view("prescriptionSelf", compact("appointment", "doctor"));
     }
+
+    // public function prescriptionSelf($id)
+    // {
+    //     $appointment = Appointment::find($id);
+    //     $doctor = Doctor::find($appointment->doctor_id);
+    //     return view("prescriptionSelf", compact("appointment", "doctor"));
+    // }
 
     public function appointment_list($type="")
     {
