@@ -66,7 +66,6 @@ class AppointmentController extends Controller
         $assign->save();
 
         return redirect()->route("prescription", $assign->id);
-
     }
 
     /**
@@ -121,8 +120,10 @@ class AppointmentController extends Controller
     {
         $appointment = Appointment::find($id);
         $doctor = Doctor::find($appointment->doctor_id);
-        // return view("prescription", compact("appointment", "doctor"));
-        return view("prescriptionSelf", compact("appointment", "doctor"));
+        if ($doctor->template_type == 1) {
+            return view("prescriptionSelf", compact("appointment", "doctor"));
+        }
+        return view("prescription", compact("appointment", "doctor"));
     }
 
     // public function prescriptionSelf($id)
@@ -132,12 +133,12 @@ class AppointmentController extends Controller
     //     return view("prescriptionSelf", compact("appointment", "doctor"));
     // }
 
-    public function appointment_list($type="")
+    public function appointment_list($type = "")
     {
-        if($type==""){
+        if ($type == "") {
             $appointment = Appointment::orderBy("id", "desc")->get();
-        }else{
-            $appointment = Appointment::where("priority","Emergency")->orderBy("id", "desc")->get();
+        } else {
+            $appointment = Appointment::where("priority", "Emergency")->orderBy("id", "desc")->get();
         }
 
         return view("appointment_list", compact("appointment"));

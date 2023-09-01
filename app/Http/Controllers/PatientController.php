@@ -1,6 +1,7 @@
 <?php
 
 namespace App\Http\Controllers;
+
 use App\Models\Appointment;
 use App\Models\Patient;
 use App\Models\Department;
@@ -30,7 +31,7 @@ class PatientController extends Controller
 
         $id = DB::select("SHOW TABLE STATUS LIKE 'patients'");
         $next_id = $id[0]->Auto_increment;
-        $connect = Http::get('https://druglix.ma-his.com/api/create_customer/'.$next_id.'_'.$request->patient_name.'_'.$request->phone.'_'.$request->address);
+        $connect = Http::get('https://druglix.ma-his.com/api/create_customer/' . $next_id . '_' . $request->patient_name . '_' . $request->phone . '_' . $request->address);
         $patients = new Patient();
         $patients->patient_name = $request->patient_name;
         $patients->phone = $request->phone;
@@ -73,7 +74,7 @@ class PatientController extends Controller
 
     public function delete_patient($id)
     {
-        $connect = Http::get('https://druglix.ma-his.com/api/delete_customer/'.$id);
+        $connect = Http::get('https://druglix.ma-his.com/api/delete_customer/' . $id);
 
         $patient = Patient::findOrFail($id);
         $patient->delete();
@@ -89,7 +90,7 @@ class PatientController extends Controller
 
     public function update_patient(Request $request, $id)
     {
-        $connect = Http::get('https://druglix.ma-his.com/api/edit_customer/'.$id.'/'.$id.'_'.$request->patient_name.'_'.$request->phone.'_'.$request->address);
+        $connect = Http::get('https://druglix.ma-his.com/api/edit_customer/' . $id . '/' . $id . '_' . $request->patient_name . '_' . $request->phone . '_' . $request->address);
 
         $patients = Patient::find($id);
 
@@ -125,9 +126,11 @@ class PatientController extends Controller
 
     public function search_patient(Request $request)
     {
-        $get_id = explode("-",$request->searchField);
-
-        $result = DB::select("select * from  patients where id='$get_id[1]' group by patient_name");
+        $get_id = explode("-", $request->searchField);
+        if (isset($get_id[1]))
+            $result = DB::select("select * from  patients where id='$get_id[1]' group by patient_name");
+        else
+            $result = DB::select("select * from  patients where phone like '%$get_id[0]%' or patient_name like '%$get_id[0]%'  group by patient_name");
 
         return json_encode($result);
     }
@@ -135,11 +138,10 @@ class PatientController extends Controller
     {
         $app = $request->searchField;
         $app_id = explode("-", $app);
-        if(isset($app_id)){
+        if (isset($app_id)) {
             $result = DB::select("select * from  appointments where id='$app_id[3]'");
 
             return json_encode($result);
         }
-
     }
 }
