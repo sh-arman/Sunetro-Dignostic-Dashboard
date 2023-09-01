@@ -101,7 +101,7 @@
                                         <div class="row">
                                             <div class="col-xs-4">
                                                 <label for="example-input-normal">Select Appointment Date</label>
-                                                <input class="form-control" type="date" id="app_date"
+                                                <input class="form-control" type="date" id="app_date" value="{{ date('Y-m-d') }}"
                                                        name="app_date" placeholder="select drug" required/>
                                             </div>
                                         </div>

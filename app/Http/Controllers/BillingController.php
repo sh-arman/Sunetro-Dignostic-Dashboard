@@ -20,7 +20,7 @@ class BillingController extends Controller
     public function index()
     {
         //
-        $bill_list = DB::select("select *,sum(paid) as t_paid,sum(discount) as t_discount from billings group by bill_id order by id asc");
+        $bill_list = DB::select("select *,sum(paid) as t_paid,sum(discount) as t_discount from billings group by bill_id order by id desc");
         return view("bill_list", compact("bill_list"));
     }
 
@@ -36,7 +36,6 @@ class BillingController extends Controller
         $package = package::groupBy('p_name')->get();
         $service = Service::all();
         return view("billing", compact("doctor", "service", "package"));
-
     }
 
     /**
@@ -64,6 +63,7 @@ class BillingController extends Controller
                 $bill->address = $request->address;
                 $bill->doctor_id = $request->doctor_id;
                 $bill->date = $request->date;
+                $bill->trans_date = date('Y-m-d');
                 $bill->item_name = $request->item_name[$i];
                 $bill->item_id = $request->item_id[$i];
                 $bill->quantity = $request->quantity[$i];
@@ -90,24 +90,23 @@ class BillingController extends Controller
         }
         $to = $request->phone;
 
-        $message = "Hello Sir, Your Bill: " . $bill_id . " has been generated. Bill Amount " . $request->sub_total . " tk. You paid " . $request->paid . " tk & your due " . $request->due . " tk. \n Maa Hospital";
-        $token = "2bc03f6503201af3b20462355ec8c621";
-        $url = "http://api.smscpanel.net/api.php";
+        // $message = "Hello Sir, Your Bill: " . $bill_id . " has been generated. Bill Amount " . $request->sub_total . " tk. You paid " . $request->paid . " tk & your due " . $request->due . " tk. \n Maa Hospital";
+        // $token = "2bc03f6503201af3b20462355ec8c621";
+        // $url = "http://api.smscpanel.net/api.php";
 
-        $data = array(
-            'to' => "$to",
-            'message' => "$message",
-            'token' => "$token"
-        ); // Add parameters in key value
-        $ch = curl_init(); // Initialize cURL
-        curl_setopt($ch, CURLOPT_URL, $url);
-        curl_setopt($ch, CURLOPT_ENCODING, '');
-        curl_setopt($ch, CURLOPT_POSTFIELDS, http_build_query($data));
-        curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
-        $smsresult = curl_exec($ch);
+        // $data = array(
+        //     'to' => "$to",
+        //     'message' => "$message",
+        //     'token' => "$token"
+        // ); // Add parameters in key value
+        // $ch = curl_init(); // Initialize cURL
+        // curl_setopt($ch, CURLOPT_URL, $url);
+        // curl_setopt($ch, CURLOPT_ENCODING, '');
+        // curl_setopt($ch, CURLOPT_POSTFIELDS, http_build_query($data));
+        // curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
+        // $smsresult = curl_exec($ch);
 
         return redirect("/invoice/" . $next_id);
-
     }
 
     /**
@@ -177,7 +176,6 @@ class BillingController extends Controller
 
         $bill_list = DB::select("select billings.*,sum(discount) as t_discount, sum(paid)  as t_paid from billings where bill_id='$request->biil_id' group by bill_id");
         return view("bill_info_for_collection", compact("bill_list"));
-
     }
 
     public function store_collection_payment(Request $request)
@@ -194,11 +192,12 @@ class BillingController extends Controller
         $bill->quantity = 0;
         $bill->unit_price = 0;
         $bill->p_total = 0;
-        $bill->sub_total = $request->subtotal;
+        $bill->sub_total = 0;
         $bill->discount = $request->discount;
         $bill->final_total = $request->total;
         $bill->paid = $request->paid;
         $bill->collector_name = Auth::user()->name;
+        $bill->trans_date = date('Y-m-d');
         $bill->due = 0;
 
 

@@ -16,7 +16,6 @@ class DoctorController extends Controller
     {
         $doctor = Doctor::latest()->get();
         return view('doctor.doctor', compact('doctor'));
-
     }
 
     public function create_doctors()
@@ -45,6 +44,7 @@ class DoctorController extends Controller
         $doctors->address = $request->address;
         $doctors->education = $request->education;
         $doctors->status = $request->status;
+        $doctors->template_type = $request->template_type;
 
 
         if ($request->hasFile('picture')) {
@@ -104,6 +104,7 @@ class DoctorController extends Controller
         $doctors->address = $request->address;
         $doctors->education = $request->education;
         $doctors->status = $request->status;
+        $doctors->template_type = $request->template_type;
 
 
         if ($request->hasFile('picture')) {
@@ -131,13 +132,13 @@ class DoctorController extends Controller
     public function profile_doctors($id)
     {
         $doctors = Doctor::find($id);
-        $appointment_details  = Appointment::where('doctor_id',$id)->orderBy('id','desc')->get();
-        return view('doctor.doctor_profile', compact('doctors','appointment_details'));
+        $appointment_details  = Appointment::where('doctor_id', $id)->orderBy('id', 'desc')->get();
+        return view('doctor.doctor_profile', compact('doctors', 'appointment_details'));
     }
 
     public function departmentWiseDoctor(Request $request)
     {
-        $today = $request->to_date;//date("Y-m-d")
+        $today = $request->to_date; //date("Y-m-d")
         $day = date('l', strtotime($today));
         $department_id = $request->value;
         $doctor = DB::select("select `doctors`.*,`assign_doctor_schedules`.room_no from `doctors` inner join `assign_doctor_schedules`
@@ -145,5 +146,4 @@ class DoctorController extends Controller
                         '$today' BETWEEN from_date and to_date and department_id = '$department_id' and doctor_schedule ='$day'");
         return json_encode($doctor);
     }
-
 }

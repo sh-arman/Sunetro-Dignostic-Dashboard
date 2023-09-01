@@ -166,7 +166,7 @@
                             <a href="{{ route('appointment-report') }}">Appointment Reports</a>
                         </li>
                         <li>
-                            <a href="{{ route('store_category') }}">Sales Reports</a>
+                            <a href="{{ route('sales-report') }}">Sales Reports</a>
                         </li>
 
                     </ul>

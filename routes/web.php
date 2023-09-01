@@ -34,6 +34,7 @@ Route::group(['middleware' => 'auth'], function () {
     Route::get('/dashboard', [HomeController::class, 'dashboard'])->name('dashboard');
     Route::get('/dashboard_search', [HomeController::class, 'dashboard_search'])->name('dashboard_search');
     Route::get('/appiontment_search', [ReportController::class, 'appiontment_search'])->name('appiontment_search');
+    Route::get('/sales_search', [ReportController::class, 'sales_search'])->name('sales_search');
     # Room
     Route::get('/room', [RoomController::class, 'all_room'])->name('room');
     Route::get('/room/create', [RoomController::class, 'create'])->name('create_room');
@@ -184,6 +185,7 @@ Route::group(['middleware' => 'auth'], function () {
 
 
     Route::get('appointment-report', [ReportController::class, 'appointmentReport'])->name('appointment-report');
+    Route::get('sales-report', [ReportController::class, 'salesReport'])->name('sales-report');
 
     Route::resource("AssignDoctorSchedule", AssignDoctorScheduleController::class);
     Route::resource("Appointment", AppointmentController::class);
