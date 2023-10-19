@@ -99,7 +99,7 @@ Route::group(['middleware' => 'auth'], function () {
     Route::get('/doctors/details/{id}', [DoctorController::class, 'profile_doctors'])->name('detail_doctors');
 
     Route::post('department-wise-doctor', [DoctorController::class, 'departmentWiseDoctor'])->name('department-wise-doctor');
-    Route::get('/prescription/{id}', [AppointmentController::class, 'prescription'])->name('prescription');
+    Route::get('/prescription/{id}/{invoice_id?}', [AppointmentController::class, 'prescription'])->name('prescription');
     // Route::get('/prescriptionSelf/{id}', [AppointmentController::class, 'prescriptionSelf'])->name('prescriptionSelf');
     Route::get('/appointment_list/{type?}', [AppointmentController::class, 'appointment_list'])->name('appointment_list');
     # new born

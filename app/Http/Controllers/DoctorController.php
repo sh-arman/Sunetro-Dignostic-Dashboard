@@ -30,21 +30,24 @@ class DoctorController extends Controller
 
         $doctors = new Doctor();
 
-        $doctors->doctor_name = $request->doctor_name;
-        $doctors->phone = $request->phone;
-        $doctors->gender = $request->gender;
-        $doctors->nid = $request->nid;
+        $doctors->doctor_name   = $request->doctor_name;
+        $doctors->phone         = $request->phone;
+        $doctors->gender        = $request->gender;
+        $doctors->nid           = $request->nid;
         $doctors->department_id = $request->department_id;
-        $doctors->designation = $request->designation;
-        $doctors->specialist = $request->specialist;
-        $doctors->email = $request->email;
-        $doctors->password = $request->password;
+        $doctors->designation   = $request->designation;
+        $doctors->specialist    = $request->specialist;
+        $doctors->email         = $request->email;
+        $doctors->password      = $request->password;
         $doctors->date_of_birth = $request->date_of_birth;
-        $doctors->bio = $request->bio;
-        $doctors->address = $request->address;
-        $doctors->education = $request->education;
-        $doctors->status = $request->status;
+        $doctors->bio           = $request->bio;
+        $doctors->address       = $request->address;
+        $doctors->education     = $request->education;
+        $doctors->status        = $request->status;
         $doctors->template_type = $request->template_type;
+        $doctors->visit_fee     = $request->visit_fee;
+        $doctors->followup      = $request->followup;
+        $doctors->report        = $request->report;
 
 
         if ($request->hasFile('picture')) {
@@ -105,7 +108,9 @@ class DoctorController extends Controller
         $doctors->education = $request->education;
         $doctors->status = $request->status;
         $doctors->template_type = $request->template_type;
-
+        $doctors->visit_fee     = $request->visit_fee;
+        $doctors->followup      = $request->followup;
+        $doctors->report        = $request->report;
 
         if ($request->hasFile('picture')) {
             $file = $request->file('picture');
