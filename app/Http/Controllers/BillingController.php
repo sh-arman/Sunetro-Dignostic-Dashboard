@@ -88,7 +88,7 @@ class BillingController extends Controller
                 $bill->save();
             }
         }
-        $to = $request->phone;
+
 
         // $message = "Hello Sir, Your Bill: " . $bill_id . " has been generated. Bill Amount " . $request->sub_total . " tk. You paid " . $request->paid . " tk & your due " . $request->due . " tk. \n Maa Hospital";
         // $token = "2bc03f6503201af3b20462355ec8c621";
@@ -202,25 +202,6 @@ class BillingController extends Controller
 
 
         $bill->save();
-
-        $to = $request->phone;
-
-        $message = "Dear sir recently you paid " . $request->paid . " tk as per your due for Bill: " . $request->bill_id . ". \n Maa Hospital";
-        $token = "2bc03f6503201af3b20462355ec8c621";
-        $url = "http://api.smscpanel.net/api.php";
-
-        $data = array(
-            'to' => "$to",
-            'message' => "$message",
-            'token' => "$token"
-        ); // Add parameters in key value
-        $ch = curl_init(); // Initialize cURL
-        curl_setopt($ch, CURLOPT_URL, $url);
-        curl_setopt($ch, CURLOPT_ENCODING, '');
-        curl_setopt($ch, CURLOPT_POSTFIELDS, http_build_query($data));
-        curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
-        $smsresult = curl_exec($ch);
-
 
         toastr()->success("Collection Complete");
         return redirect()->back();

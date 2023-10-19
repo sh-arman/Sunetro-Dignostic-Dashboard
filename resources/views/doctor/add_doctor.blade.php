@@ -204,6 +204,28 @@
                                                         <option value="1">Special</option>
                                                     </select>
                                                 </div>
+                                                <div class="col-md-4 col-xs-6">
+                                                    <label for="visit_fee">Visit Fee(Appointment Fee)</label>
+                                                    <input class="form-control" type="text" id="visit_fee"
+                                                        required name="visit_fee"
+                                                        placeholder="Visit Fee(Appointment Fee)" />
+
+                                                </div>
+
+                                                <div class="col-md-4 col-xs-6">
+                                                    <label for="followup">Followup</label>
+                                                    <input class="form-control" type="text" id="followup"
+                                                        required name="followup" placeholder="Followup" />
+
+                                                </div>
+
+
+                                                <div class="col-md-4 col-xs-6">
+                                                    <label for="report">Report:</label>
+                                                    <input class="form-control" type="text" id="report"
+                                                        required name="report" placeholder="Report" />
+
+                                                </div>
 
 
                                                 <div class="col-md-4 col-xs-6">
