@@ -102,7 +102,7 @@
                         {{-- <b>Permanent Address: </b>Village : {{$born->per_village}}P.O : {{$born->per_p_o}} Upazila: {{$born->per_upazila}} District: {{$born->per_district}} --}}
 
                         <br><br>
-                        <img class="pull-right" src="{{ asset('assets/img/photos/bill.png') }}"  alt="">
+                        <img class="pull-right" src="{{ asset('assets/img/logo/logo2.jpeg') }}"  alt="">
                         <p><small><b>Issue Date: {{$born->c_date}} </b></small></P>
                     </p><br>
                   </blockquote>

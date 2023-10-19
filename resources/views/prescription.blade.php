@@ -83,7 +83,6 @@
             </header>
             <!-- End header -->
 
-<<<<<<< HEAD
                     <div class="collapse navbar-collapse" id="header-navbar-collapse">
                         <ul class="nav navbar-nav navbar-right navbar-toolbar hidden-sm hidden-xs">
                             <li>
@@ -107,7 +106,11 @@
                 </div>
                  <div class="card-header">
                     <div class="col-md-12" style="margin-top: -20px; border-bottom: 1px solid #179AE8;">
-                        <div class="col-md-6 pull-left">
+
+
+
+
+                        <div class="col pull-left">
                             @php
                             $barID = 'A-'.date("Y",strtotime($appointment->created_at)).'-'.date("m",strtotime($appointment->created_at)).'-'.$appointment->id;
                             @endphp
@@ -119,18 +122,32 @@
                                     <b>Appointment ID: A-{{ date("Y",strtotime($appointment->created_at)) }}-{{ date("m",strtotime($appointment->created_at)) }}-{{ $appointment->id }} </b><br>
                                     <b>Patient Name: {{ $appointment->fullname }}</b><br>
                                     <b>Phone: </b>{{ $appointment->phone }} <br>
-                                    <b>Age: </b>{{ $appointment->age }} ||
-                                    <b>Gender: </b>{{ $appointment->gender }} || <b>BP: </b>{{ $appointment->bp }}
-                                    <br>
-                                    <b>Address: </b>{{$appointment->address}}
+                                    {{-- <b>Age: </b>{{ $appointment->age }} <br> --}}
+                                    <b>Gender: </b>{{ $appointment->gender }} | <b>Age: </b>{{ $appointment->age }} <br>
+                                    <b>BP: </b>{{ $appointment->bp }} <br>
+                                    {{-- <b>Address: </b>{{$appointment->address}} <br> --}}
+                                    <b>Serial: </b>{{ $appointment->sl }} <br>
+                                    <b>Room: </b>{{ $appointment->room_no }} <br>
+                                    <b>Date: </b>{{ date("d M,Y",strtotime($appointment->app_date)) }}
                                 </small>
                             </p>
                         </div>
-                        <div class="col-md-6 text-right">
-                            <b>Serial: {{ $appointment->sl }}</b> || <b>{{ $appointment->room_no }}</b> || Date: {{ date("d M,Y",strtotime($appointment->app_date)) }}<br>
-                            <p><small> Doctor name: <b>{{ $doctor->doctor_name }}</b> <br>
+                        <div class="col">
+                            {{-- <b>Serial: {{ $appointment->sl }}</b> || <b>{{ $appointment->room_no }}</b> || Date: {{ date("d M,Y",strtotime($appointment->app_date)) }}<br> --}}
+                            <p class="text-right">
+                                <b>
+                                Dr. M A Halim Khan <br>
+                                MBBS, BCS ( Health ) <br>
+                                MD- Endocrinology & Metabolism <br>
+                                Trained on advanced Endocrinology (Singapore ) <br>
+                                Trained on advanced Diabetology ( Boston ,USA) <br>
+                                Associate Professor & Head of the Department of Endocrinology <br>
+                                Shaheed Suhrawardy medical college & hospital <br>
+                                Diabetes ,Thyroid & Hormone Specialist <br>
+                                BMDC registration no : A-39336</b>
+                                {{-- <small> Doctor name: <b>{{ $doctor->doctor_name }}</b> <br>
                                     {{ $doctor->bio }}
-                                </small>
+                                </small> --}}
                             </p>
                         </div>
                     </div>
@@ -139,7 +156,7 @@
 
                     <div style="
                     border-left: 1.8px solid #179AE8;
-                    height:  65%;
+                    height: 60%;
                     position:absolute;
                     left: 25%;">
                     </div>
@@ -210,64 +227,6 @@
                             <img src="{{ asset("assets/img/logo/logo2.jpeg") }}"
                                 style="width:30%; opacity:30%; margin: auto; display: block; margin-top: 6rem;"
                                 alt=""/>
-=======
-            <main class="app-layout-content">
-                <!-- Page Content -->
-                <div class="container">
-                    <div class="card">
-                        <div class="row">
-                            <div class="col-md-12">
-                                <div class="js-slider slick-nav-white slick-nav-hover">
-                                    <div>
-                                        <img class="img-responsive" src="{{ asset('assets/img/logo/logo4.png') }}"
-                                            width="100%" alt="" />
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="card-header">
-                                <div class="col-md-12" style="margin-top: -20px; border-bottom: 1px solid #9C9C9C;">
-                                    <div class="col-md-6 pull-left">
-                                        @php
-                                            $barID = 'A-' . date('Y', strtotime($appointment->created_at)) . '-' . date('m', strtotime($appointment->created_at)) . '-' . $appointment->id;
-                                        @endphp
-                                        <img src="data:image/png;base64,{{ DNS1D::getBarcodePNG($barID, 'C39') }}"
-                                            alt="barcode" /><br>
-                                        <p>
-                                            <small>
-                                                <b>Appointment ID:
-                                                    A-{{ date('Y', strtotime($appointment->created_at)) }}-{{ date('m', strtotime($appointment->created_at)) }}-{{ $appointment->id }}
-                                                </b><br>
-                                                <b>Patient Name: {{ $appointment->fullname }}</b><br>
-                                                <b>Phone: </b>{{ $appointment->phone }} <br>
-                                                <b>Age: </b>{{ $appointment->age }} ||
-                                                <b>Gender: </b>{{ $appointment->gender }} || <b>BP:
-                                                </b>{{ $appointment->bp }}
-                                                <br>
-                                                <b>Address: </b>{{ $appointment->address }}
-                                            </small>
-                                        </p>
-                                    </div>
-                                    <div class="col-md-6 text-right">
-                                        <b>Serial: {{ $appointment->sl }}</b> || <b>{{ $appointment->room_no }}</b> ||
-                                        Date: {{ date('d M,Y', strtotime($appointment->app_date)) }}<br>
-                                        <p><small> Doctor name: <b>{{ $doctor->doctor_name }}</b> <br>
-                                                {{ $doctor->bio }}
-                                            </small>
-                                        </p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="card-block" style="min-height: 50vh;">
-                                <h1>&#8478;</h1>
-
-                                <img src="{{ asset('assets/img/logo/logo2.jpeg') }}"
-                                    style="width:30%; opacity:30%; margin: auto; display: block; margin-top: 6rem;"
-                                    alt="" />
-
-
-                            </div>
-
->>>>>>> 7915a6bf3a3627552c04da0b2ea81fc150e373c3
                         </div>
 
 
@@ -293,17 +252,10 @@
                             <b style="color: red; font-weight: bold;">মোবাইলঃ ০১৭৬৬-১১১১৩৭</b>  <br>
                         </p>
                     </div>
-<<<<<<< HEAD
             </footer>
             </div> --}}
             <!-- End Page Content -->
         </main>
-=======
-            </footer> --}}
-                </div>
-                <!-- End Page Content -->
-            </main>
->>>>>>> 7915a6bf3a3627552c04da0b2ea81fc150e373c3
 
         </div>
         <!-- .app-layout-container -->

@@ -85,7 +85,7 @@
                         <div class="col-md-12">
                             <div class="js-slider slick-nav-white slick-nav-hover text-center">
                                 <div style="margin-left: 20px;">
-                                    <img class="img-responsive" src="../../assets/img/logo/logo3.png" width="96%"
+                                    <img class="img-responsive" src="../../assets/img/logo/logo5.png" width="96%"
                                          alt=""/>
                                 </div>
                             </div>

@@ -102,7 +102,7 @@
                         <b>Relative's Phone: </b>+88 {{$death->relative_phone}}  ||  <b>Relative's NID: </b>{{$death->relative_nid}} <br>
                         <b>Relative's Address: </b>{{$death->relative_address}}
                         <br><br>
-                        <img src="{{ asset('assets/img/photos/bill.png') }}"  alt="">
+                        <img src="{{ asset('assets/img/logo/logo2.jpeg') }}"  alt="">
                         <p><small><b>Issue Date: {{$death->issue_date}} </b></small></P>
                     </p><br>
                   </blockquote>
