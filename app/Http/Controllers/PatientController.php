@@ -30,8 +30,6 @@ class PatientController extends Controller
     {
 
         $id = DB::select("SHOW TABLE STATUS LIKE 'patients'");
-        $next_id = $id[0]->Auto_increment;
-        $connect = Http::get('https://druglix.ma-his.com/api/create_customer/' . $next_id . '_' . $request->patient_name . '_' . $request->phone . '_' . $request->address);
         $patients = new Patient();
         $patients->patient_name = $request->patient_name;
         $patients->phone = $request->phone;
@@ -74,8 +72,6 @@ class PatientController extends Controller
 
     public function delete_patient($id)
     {
-        $connect = Http::get('https://druglix.ma-his.com/api/delete_customer/' . $id);
-
         $patient = Patient::findOrFail($id);
         $patient->delete();
         toastr()->error('Patient Deleted Successfully.');
@@ -90,8 +86,6 @@ class PatientController extends Controller
 
     public function update_patient(Request $request, $id)
     {
-        $connect = Http::get('https://druglix.ma-his.com/api/edit_customer/' . $id . '/' . $id . '_' . $request->patient_name . '_' . $request->phone . '_' . $request->address);
-
         $patients = Patient::find($id);
 
         $patients->patient_name = $request->patient_name;

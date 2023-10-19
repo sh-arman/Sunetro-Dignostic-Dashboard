@@ -3,9 +3,12 @@
 namespace App\Http\Controllers;
 
 use App\Models\Appointment;
+use App\Models\billing;
 use App\Models\Department;
 use App\Models\Doctor;
+use App\Models\Service;
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\DB;
 
 class AppointmentController extends Controller
@@ -62,10 +65,87 @@ class AppointmentController extends Controller
         $assign->bp = $request->bp;
         $assign->priority = $request->priority;
         $assign->room_no = $request->room;
+        $assign->weight = $request->weight;
+        $assign->appointment_type = $request->appointment_type;
+        $assign->pay_bill = $request->pay_bill;
         $assign->sl = count($runinng_sl) + 1;
         $assign->save();
+        $bill_id = "";
+        if ($request->pay_bill == "Yes") {
+            $doctorInfo = Doctor::find($doctor_id[0]);
+            $item_Info = Service::where('itemc_code', $request->appointment_type)->first();
 
-        return redirect()->route("prescription", $assign->id);
+            if (!isset($item_Info->title)) {
+                Service::insert([
+                    'title' => strtoupper($request->appointment_type),
+                    'itemc_code' => $request->appointment_type,
+                    'rate' => 0,
+                    'status' => 1,
+                    'created_at' => date("Y-m-d h:i:s a")
+                ]);
+
+                $item_Info = Service::where('itemc_code', $request->appointment_type)->first();
+            }
+
+
+            $id = DB::select("SHOW TABLE STATUS LIKE 'billings'");
+            $next_id = $id[0]->Auto_increment;
+            $bill_id = 'B-' . date("Y-m") . '-' . $next_id;
+
+
+
+            $bill = new billing();
+            $bill->bill_id = $bill_id;
+            $bill->patient_id = $request->patient_id;
+            $bill->fullname = $request->fullname;
+            $bill->phone = $request->phone;
+            $bill->address = $request->address;
+            $bill->doctor_id = $doctor_id[0];
+            $bill->date = date('Y-m-d');;
+            $bill->trans_date = date('Y-m-d');
+            $bill->item_name = $item_Info->title;
+            $bill->item_id = $item_Info->id;
+            $bill->quantity = 1;
+            if ($request->appointment_type == "Appointment") {
+                $bill->unit_price = $doctorInfo->visit_fee;
+                $bill->p_total = $doctorInfo->visit_fee;
+                $bill->sub_total = $doctorInfo->visit_fee;
+                $bill->discount = 0;
+                $bill->final_total = $doctorInfo->visit_fee;
+                $bill->paid = $doctorInfo->visit_fee;
+                $bill->due = 0;
+            }
+
+
+            if ($request->appointment_type == "followup") {
+                $bill->unit_price = $doctorInfo->followup;
+                $bill->p_total = $doctorInfo->followup;
+                $bill->sub_total = $doctorInfo->followup;
+                $bill->discount = 0;
+                $bill->final_total = $doctorInfo->followup;
+                $bill->paid = $doctorInfo->followup;
+                $bill->due = 0;
+            }
+
+
+
+            if ($request->appointment_type == "report") {
+                $bill->unit_price = $doctorInfo->report;
+                $bill->p_total = $doctorInfo->report;
+                $bill->sub_total = $doctorInfo->report;
+                $bill->discount = 0;
+                $bill->final_total = $doctorInfo->report;
+                $bill->paid = $doctorInfo->report;
+                $bill->due = 0;
+            }
+
+
+            $bill->collector_name = Auth::user()->name;
+
+            $bill->save();
+        }
+
+        return redirect()->route("prescription", [$assign->id, $bill_id]);
     }
 
     /**
@@ -116,14 +196,20 @@ class AppointmentController extends Controller
         //
     }
 
-    public function prescription($id)
+    public function prescription($id, $invoice_id = "")
     {
         $appointment = Appointment::find($id);
         $doctor = Doctor::find($appointment->doctor_id);
-        if ($doctor->template_type == 1) {
-            return view("prescriptionSelf", compact("appointment", "doctor"));
+        $bill = "";
+        if ($invoice_id != "") {
+            $bill = billing::where('bill_id', $invoice_id)->first();
         }
-        return view("prescription", compact("appointment", "doctor"));
+
+        if ($doctor->template_type == 1) {
+            return view("prescriptionSelf", compact("appointment", "doctor", "bill"));
+        }
+
+        return view("prescription", compact("appointment", "doctor", 'bill'));
     }
 
     // public function prescriptionSelf($id)
