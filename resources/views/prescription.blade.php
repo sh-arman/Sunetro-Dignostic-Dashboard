@@ -73,22 +73,83 @@
                 <!-- .container-fluid -->
             </nav>
             <!-- .navbar-default -->
+            <div class="row" style="min-height: 100vh;">
+                <div class="col-md-12">
+                    <div class="js-slider slick-nav-white slick-nav-hover">
+                        <div>
+                            <img class="img-responsive" src="{{ asset("assets/img/logo/logo5.png") }}" width="100%"  alt=""/>
+                        </div>
+                    </div>
+                </div>
+                 <div class="card-header">
+                    <div class="col-md-12" style="margin-top: -20px; border-bottom: 1px solid #179AE8;">
+                        <div class="col-md-6 pull-left">
+                            @php
+                            $barID = 'A-'.date("Y",strtotime($appointment->created_at)).'-'.date("m",strtotime($appointment->created_at)).'-'.$appointment->id;
+                            @endphp
+                            <img
+                                src="data:image/png;base64,{{DNS1D::getBarcodePNG($barID, 'C39')}}"
+                                alt="barcode"/><br>
+                            <p>
+                                <small>
+                                    <b>Appointment ID: A-{{ date("Y",strtotime($appointment->created_at)) }}-{{ date("m",strtotime($appointment->created_at)) }}-{{ $appointment->id }} </b><br>
+                                    <b>Patient Name: {{ $appointment->fullname }}</b><br>
+                                    <b>Phone: </b>{{ $appointment->phone }} <br>
+                                    <b>Age: </b>{{ $appointment->age }} ||
+                                    <b>Gender: </b>{{ $appointment->gender }} || <b>BP: </b>{{ $appointment->bp }}
+                                    <br>
+                                    <b>Address: </b>{{$appointment->address}}
+                                </small>
+                            </p>
+                        </div>
+                        <div class="col-md-6 text-right">
+                            <b>Serial: {{ $appointment->sl }}</b> || <b>{{ $appointment->room_no }}</b> || Date: {{ date("d M,Y",strtotime($appointment->app_date)) }}<br>
+                            <p><small> Doctor name: <b>{{ $doctor->doctor_name }}</b> <br>
+                                    {{ $doctor->bio }}
+                                </small>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-block" >
+
+                    <div style="
+                    border-left: 1.8px solid #179AE8;
+                    height:  65%;
+                    position:absolute;
+                    left: 25%;">
+                    </div>
+
+
+
+                            <h1 style="left: 28%; position:absolute;" >&#8478;</h1>
+
+                            <img src="{{ asset("assets/img/logo/logo2.jpeg") }}"
+                                style="width:30%; opacity:5%; margin: auto; display: block; margin-top: 6rem;"
+                                alt=""/>
+                </div>
+            </div>
         </header>
         <!-- End header -->
 
+        {{-- <img class="img-responsive" src="{{ asset("assets/img/logo/logo5.png") }}" width="100%"  alt=""/> --}}
         <main class="app-layout-content">
+
+
             <!-- Page Content -->
+            {{--
             <div class="container">
                 <div class="card">
                     <div class="row">
+
                         <div class="col-md-12">
                             <div class="js-slider slick-nav-white slick-nav-hover">
                                 <div>
-                                    <img class="img-responsive" src="{{ asset("assets/img/logo/logo4.png") }}" width="100%"  alt=""/>
+                                    <img class="img-responsive" src="{{ asset("assets/img/logo/logo5.png") }}" width="100%"  alt=""/>
                                 </div>
                             </div>
                         </div>
-                        <div class="card-header">
+                         <div class="card-header">
                             <div class="col-md-12" style="margin-top: -20px; border-bottom: 1px solid #9C9C9C;">
                                 <div class="col-md-6 pull-left">
                                     @php
@@ -118,14 +179,13 @@
                                 </div>
                             </div>
                         </div>
+
                         <div class="card-block" style="min-height: 50vh;">
                             <h1>&#8478;</h1>
 
                             <img src="{{ asset("assets/img/logo/logo2.jpeg") }}"
                                 style="width:30%; opacity:30%; margin: auto; display: block; margin-top: 6rem;"
                                 alt=""/>
-
-
                         </div>
 
                     </div>
@@ -153,8 +213,8 @@
                             <b style="color: red; font-weight: bold;">মোবাইলঃ ০১৭৬৬-১১১১৩৭</b>  <br>
                         </p>
                     </div>
-            </footer> --}}
-            </div>
+            </footer>
+            </div> --}}
             <!-- End Page Content -->
         </main>
 
