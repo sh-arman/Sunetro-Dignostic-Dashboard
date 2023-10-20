@@ -96,7 +96,7 @@
                 <!-- .container-fluid -->
             </nav>
             <!-- .navbar-default -->
-            <div class="row" style="min-height: 100vh;">
+            <div class="row" style="min-height: 80vh;">
                 <div class="col-md-12">
                     <div class="js-slider slick-nav-white slick-nav-hover">
                         <div>
@@ -106,8 +106,6 @@
                 </div>
                  <div class="card-header">
                     <div class="col-md-12" style="margin-top: -20px; border-bottom: 1px solid #179AE8;">
-
-
 
 
                         <div class="col pull-left">
@@ -120,23 +118,20 @@
                             <p>
                                 <small>
                                     <b>Appointment ID: A-{{ date("Y",strtotime($appointment->created_at)) }}-{{ date("m",strtotime($appointment->created_at)) }}-{{ $appointment->id }} </b><br>
-                                    <b>Patient Name: {{ $appointment->fullname }}</b><br>
+                                    <b>Patient Name: </b>{{ $appointment->fullname }} | <b>Gender: </b>{{ $appointment->gender }}  | <b>Age: </b>{{ $appointment->age }}<br>
                                     <b>Phone: </b>{{ $appointment->phone }} <br>
-                                    {{-- <b>Age: </b>{{ $appointment->age }} <br> --}}
-                                    <b>Gender: </b>{{ $appointment->gender }} | <b>Age: </b>{{ $appointment->age }} <br>
+                                    <b>Weight: </b>{{ $appointment->weight }}Kg <br>
                                     <b>BP: </b>{{ $appointment->bp }} <br>
-                                    {{-- <b>Address: </b>{{$appointment->address}} <br> --}}
-                                    <b>Serial: </b>{{ $appointment->sl }} <br>
-                                    <b>Room: </b>{{ $appointment->room_no }} <br>
+                                    <b>Serial: </b>{{ $appointment->sl }} | <b>Room: </b>{{ $appointment->room_no }}  <br>
                                     <b>Date: </b>{{ date("d M,Y",strtotime($appointment->app_date)) }}
                                 </small>
                             </p>
                         </div>
                         <div class="col">
-                            {{-- <b>Serial: {{ $appointment->sl }}</b> || <b>{{ $appointment->room_no }}</b> || Date: {{ date("d M,Y",strtotime($appointment->app_date)) }}<br> --}}
                             <p class="text-right">
-                                <b>
-                                Dr. M A Halim Khan <br>
+                            <small style="font-size: 12.2px; font-weight:bold;">
+                                {{-- <small> --}}
+                                <b style="font-size: 20px; font-weight:bold;">Dr. M A Halim Khan</b> <br>
                                 MBBS, BCS ( Health ) <br>
                                 MD- Endocrinology & Metabolism <br>
                                 Trained on advanced Endocrinology (Singapore ) <br>
@@ -144,7 +139,9 @@
                                 Associate Professor & Head of the Department of Endocrinology <br>
                                 Shaheed Suhrawardy medical college & hospital <br>
                                 Diabetes ,Thyroid & Hormone Specialist <br>
-                                BMDC registration no : A-39336</b>
+                                BMDC registration no : A-39336
+                                </small>
+                            {{-- </small> --}}
                                 {{-- <small> Doctor name: <b>{{ $doctor->doctor_name }}</b> <br>
                                     {{ $doctor->bio }}
                                 </small> --}}
@@ -154,26 +151,24 @@
                 </div>
                 <div class="card-block" >
 
-                    <div style="
-                    border-left: 1.8px solid #179AE8;
-                    height: 60%;
-                    position:absolute;
-                    left: 25%;">
-                    </div>
+                    <div style="border-left: 1.8px solid #179AE8; height: 60%; position:absolute; left: 25%;"></div>
 
+                    <h1 style="left: 28%; position:absolute;" >&#8478;</h1>
 
-
-                            <h1 style="left: 28%; position:absolute;" >&#8478;</h1>
-
-                            <img src="{{ asset("assets/img/logo/logo2.jpeg") }}"
-                                style="width:30%; opacity:5%; margin: auto; display: block; margin-top: 6rem;"
-                                alt=""/>
+                    <img src="{{ asset("assets/img/logo/logo2.jpeg") }}"
+                        style="width:35%; opacity:3%; margin: auto; display: block; margin-top: 12rem;"
+                        alt=""/>
                 </div>
+                <footer style="position:absolute; bottom: -2rem; left: 20%;">
+                    <div>
+                        <p style="font-weight: bold; font-size: 14px;">সুনেত্র ডায়াগনস্টিক সেন্টার,  নেত্রকোনা - সিরিয়াল: ০১৭৫৬-০৩০০৩৮ (শুক্রবার)</p>
+                    </div>
+                </footer>
             </div>
-        </header>
-        <!-- End header -->
 
-        {{-- <img class="img-responsive" src="{{ asset("assets/img/logo/logo5.png") }}" width="100%"  alt=""/> --}}
+        </header>
+
+        <!-- End header -->
         <main class="app-layout-content">
 
 
@@ -231,29 +226,9 @@
 
 
                     </div>
-                    {{-- <footer style="display: flex; justify-content: space-around; font-size: 12px;">
-                    <div class="text-center">
-                        <p style="font-weight: bold;">চেম্বার-১ <br>
-                            ল্যাবএইড ডায়াগনস্টিক, মেরুল বাড্ডা,ঢাকা <br>
-                            <b style="color: red; font-weight: bold;">মোবাইলঃ ০১৭৬৬-৬৬০২০৮</b> <br>
-                            (শনি,সোম ও বুধবার, সন্ধ্যা ৭ টা থেকে রাত ১০টা)
-                        </p>
-                    </div>
-                    <div class="text-center">
-                        <p style="font-weight: bold;">চেম্বার-২  <br>
-                            পপুলার ডায়াগনস্টিক সেন্টার লিঃ (বাড্ডা শাখা)<br>
-                            <b style="color: red; font-weight: bold;">হটলাইনঃ ০৯৬১৩-৭৮৭৮০৯, ০৯৬৬৬-৭৮৭৮০৯</b> <br>
-                            (রবি,মঙ্গল ও বৃহস্পতিবার, সন্ধ্যা ৬:৩০ থেকে রাত ৮:৩০)
-                        </p>
-                    </div>
-                    <div class="text-center">
-                        <p style="font-weight: bold;">চেম্বার-৩ <br>
-                            ফরাজী হাসপাতাল, বনশ্রী, ঢাকা<br>
-                            <b style="color: red; font-weight: bold;">মোবাইলঃ ০১৭৬৬-১১১১৩৭</b>  <br>
-                        </p>
-                    </div>
-            </footer>
-            </div> --}}
+                    --}}
+
+            </div>
             <!-- End Page Content -->
         </main>
 

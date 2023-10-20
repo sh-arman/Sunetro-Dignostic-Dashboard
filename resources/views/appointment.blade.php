@@ -222,7 +222,7 @@
                                                         </div>
                                                     </div>
 
-                                                    <div class="col-md-3 col-xs-6">
+                                                    <div class="col-md-3 col-xs-6" style="margin-top: 1rem;">
                                                         <div class="form-material">
                                                             <select class="js-select2 form-control" required
                                                                 name="appointment_type" style="width: 100%;"
@@ -236,7 +236,7 @@
                                                         </div>
                                                     </div>
 
-                                                    <div class="col-md-3 col-xs-6">
+                                                    <div class="col-md-3 col-xs-6" style="margin-top: 1rem;">
                                                         <div class="form-material">
                                                             <select class="js-select2 form-control" name="pay_bill"
                                                               required  style="width: 100%;" data-placeholder="Choose one..">
