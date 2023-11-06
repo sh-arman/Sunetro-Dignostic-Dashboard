@@ -61,6 +61,7 @@ class BillingController extends Controller
                 $bill->fullname = $request->fullname;
                 $bill->phone = $request->phone;
                 $bill->address = $request->address;
+                $bill->age = $request->age;
                 $bill->doctor_id = $request->doctor_id;
                 $bill->date = $request->date;
                 $bill->trans_date = date('Y-m-d');

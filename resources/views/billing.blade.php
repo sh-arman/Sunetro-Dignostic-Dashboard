@@ -116,6 +116,17 @@
                                         <input class="form-control" type="text" id="age" name="address"
                                                required  placeholder="Enter Patient address"/>
                                     </div>
+
+                                    <div class="col-md-3 col-xs-6">
+                                        <label for="age">Age:</label>
+                                        <input class="form-control" type="text" id="age" name="age"
+                                               required  placeholder="Enter Patient age"/>
+                                    </div>
+
+
+
+
+
                                     <div class="col-md-3 col-xs-6">
                                         <br>
                                         <div class="form-material">

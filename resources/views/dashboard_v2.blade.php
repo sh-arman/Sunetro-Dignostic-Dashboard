@@ -169,7 +169,7 @@
                                     <div class="pull-right">
                                         <p class="h6 text-muted m-t-0 m-b-xs">Due This Day</p>
                                         <p class="h3 m-t-sm m-b-0">
-                                            ৳ {{ isset($today_amount[0]->total_due) ? $today_amount[0]->total_due : 0 }}
+                                            ৳ {{ isset($today_amount[0]->purchase_total) ? $today_amount[0]->total_due : 0 }}
                                         </p>
                                     </div>
                                     <div class="pull-left m-r">
@@ -271,7 +271,7 @@
                                         <div class="col-xs-6 col-lg-4 b-r visible-lg">
                                             <p class="h6 small text-muted">Due...</p>
                                             <p class="h3 m-t-0 m-b-md">
-                                                ৳ {{ isset($all_amount[0]->total_due) ? $all_amount[0]->total_due : 0 }}
+                                                ৳ {{ isset($all_amount[0]->purchase_total) ? $all_amount[0]->purchase_total - $all_amount[0]->total_discount - $all_amount[0]->total_paid : 0 }}
                                             </p>
                                             <div class="progress progress-mini m-b-sm">
                                                 <div class="progress-bar progress-bar-green" role="progressbar"

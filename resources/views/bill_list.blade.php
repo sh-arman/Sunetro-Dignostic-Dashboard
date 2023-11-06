@@ -133,7 +133,7 @@
                                                             <button class="btn btn-xs btn-default" title="Edit"><i
                                                                     class="ion-trash-a"></i></button>
                                                         </a>
-                                                        <a href="{{ route("bill_details",$row->bill_id) }}">
+                                                        <a href="{{ route("bill_details",$row->id) }}">
                                                             <button class="btn btn-xs btn-default" type="button"
                                                                     data-toggle="tooltip" title=""
                                                                     data-original-title="Statement"><i

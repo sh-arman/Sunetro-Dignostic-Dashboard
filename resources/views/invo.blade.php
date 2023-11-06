@@ -105,7 +105,7 @@
                                     <p><small">
                                             <b>Patient Id: {{ isset($invoice->patient_id )? "P-".$invoice->patient_id: ""}}  </b><br>
                                             <b>Name: </b>{{ $invoice->fullname }} <br>
-                                            <b>Age: </b>{{ $invoice->age }} <br>
+                                            <b>Age: </b>{{ $invoice->age }} Y<br>
                                             <b>Phone: </b>{{ $invoice->phone }} <br>
                                             <b>Address: </b>{{ $invoice->address }}
                                             <br>
